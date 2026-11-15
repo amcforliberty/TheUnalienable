@@ -1,0 +1,58 @@
+﻿.county-page .archive-intro { padding: 14px 0 18px; }
+.county-page .archive-intro h1 { font-size: clamp(29px, 4vw, 40px); }
+.county-page .archive-intro p { font-size: 16px; line-height: 1.45; }
+.county-main { font: 16px/1.52 Georgia, serif; }
+.county-main .panel, .county-main .callout { margin-block: 12px; padding: clamp(12px, 2vw, 19px); background: #fffbf2; border: 1px solid #c9af8a; }
+.county-main .callout { border-left: 3px solid #991b1b; }
+.county-main .section-title { font-size: clamp(21px, 2.4vw, 28px); line-height: 1.17; margin-bottom: 8px; padding-bottom: 4px; border-color: #d5bd95; }
+.county-main .grid { gap: 8px; align-items: start; }
+.county-main .card { min-width: 0; padding: 9px 11px; border: 1px solid #d5bd95; background: #fffaf1; overflow-wrap: anywhere; }
+.county-main .card h3, .county-main .ledger-entry h3 { font-size: 18px; line-height: 1.25; }
+.county-main p + p, .county-main h3 + p { margin-top: 5px; }
+.county-main .meta { font: 500 13px/1.35 var(--sans); }
+.county-main .ledger { gap: 10px; }
+.county-main .ledger-entry { margin: 0; padding: 10px 12px; }
+.county-main .quote { margin-block: 8px; padding: 8px 11px; font-size: 16px; line-height: 1.48; }
+.county-main .quote cite { font-size: 13px; }
+.county-main .doc-actions { gap: 6px 12px; margin-block: 6px; }
+.county-main .doc-link { font-size: 14px; }
+.county-main .county-edition { border-top: 2px solid var(--gold); }
+.edition-label { display: inline-block; margin-bottom: 4px !important; padding: 2px 6px; background: #efe6d7; color: #594529; font: 650 11px/1.4 var(--sans); }
+.edition-current { border-left: 2px solid var(--gold); }
+.edition-note { font-size: 15px; margin-bottom: 8px !important; }
+.county-jumps, .county-actions { display: flex; flex-wrap: wrap; gap: 3px 13px; font: 650 13px/1.4 var(--sans); }
+.county-jumps { border-bottom: 1px solid #d5bd95; padding-bottom: 5px; }
+.county-jumps a, .county-actions a { display: inline-flex; align-items: center; min-height: 29px; }
+.county-actions { margin-top: 3px; }
+.county-footer { padding-inline: max(18px, calc((100% - 1050px) / 2)); }
+.county-main [id] { scroll-margin-top: 11px; }
+@media (max-width: 575px) {
+  .county-jumps a, .county-actions a { min-height: 40px; }
+  .county-main .doc-link { display: inline-flex; align-items: center; min-height: 40px; }
+}
+.county-main .callout p { line-height: 1.52; }
+.county-main .broadcast { padding: 12px; }
+.county-main .broadcast h3 { font-size: clamp(17px, 2vw, 20px); line-height: 1.25; }
+.county-main .broadcast .btn { font-size: 14px; padding: 7px 10px; }
+.county-footer p { font-size: 14px; line-height: 1.45; }
+.county-page .county-document-link {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 28px;
+  padding-block: 3px;
+  color: #102238;
+  font: 650 13px/1.4 var(--sans);
+  text-decoration: underline;
+  text-underline-offset: .17em;
+  overflow-wrap: anywhere;
+}
+.county-page .county-document-link:hover { color: #991b1b; }
+.county-page .county-document-link:focus-visible { outline: 2px solid #991b1b; outline-offset: 2px; border-radius: 2px; }
+.county-main .doc-actions { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 13px; margin-block: 4px; }
+.county-main .callout p { font-size: 16px; line-height: 1.52; }
+.county-main .county-edition p, .county-main .hook-card p { margin-bottom: 3px; }
+.county-page .archive-actions { margin-top: 1px; }
+@media (max-width: 575px) {
+  .county-page .county-document-link { min-height: 38px; }
+}
