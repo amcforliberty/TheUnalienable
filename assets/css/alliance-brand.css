@@ -1,0 +1,64 @@
+.brand-type { display: block; }
+.brand-type strong { font-weight: 700; }
+.brand-prefix, .brand-suffix { font-size: .64em; letter-spacing: .05em; }
+.brand-type small { font: 600 clamp(8px,.84vw,11px)/1.2 var(--sans); letter-spacing: .075em; }
+.editorial-footer .brand-type small { font-size: 9px; line-height: 1.35; }
+.editorial-footer .channel-footer { width: auto; aspect-ratio: auto; display: inline-flex; padding: 6px 9px; gap: 4px; font: 700 12px/1.2 var(--sans); }
+.release-band { padding-block: 16px 19px; background: var(--ivory); border-bottom: 1px solid #c9af8a; }
+.release-band h2 { font-size: clamp(23px, 2.6vw, 31px); line-height: 1.15; }
+.release-lead { margin-top: 8px; padding: 12px 15px; border: 1px solid #d5bd95; border-left: 3px solid var(--gold); background: #fffbf2; }
+.release-lead h3 { font-size: clamp(18px,2vw,23px); line-height: 1.2; }
+.release-lead p { max-width: 75ch; margin-top: 4px; line-height: 1.35; }
+.release-lead .release-meta { font: 650 12px/1.3 var(--sans); color: #6b4c26; margin-bottom: 4px; }
+.release-lead .editorial-button { margin-top: 9px; min-height: 37px; }
+.release-with-cover { display: grid; grid-template-columns: minmax(150px, 24%) minmax(0,1fr); gap: 16px; align-items: center; }
+.release-with-cover img { display: block; width: 100%; max-height: 145px; object-fit: contain; background: #eee0c9; }
+.release-links { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 15px; margin-top: 8px; font: 650 13px/1.4 var(--sans); }
+.release-links a { padding-block: 4px; }
+.release-recent {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+.release-recent li {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  min-width: 0;
+  padding: 9px 12px;
+  color: var(--ink);
+  border: 1px solid #d5bd95;
+  border-top: 2px solid var(--gold);
+  background: #fffbf2;
+  font-size: 14px;
+  line-height: 1.32;
+  overflow-wrap: anywhere;
+}
+.release-recent h3 { font-size: 17px; line-height: 1.18; }
+.release-card-category { color: #62451f; font: 650 11px/1.35 var(--sans); }
+.release-card-date { color: #45576a; font: 12px/1.35 var(--sans); }
+.release-card-action { justify-self: start; font: 650 13px/1.35 var(--sans); text-underline-offset: 2px; }
+.series-home-link { color: var(--gold-light); font-size: 13px; margin-top: 4px; }
+.series-home-link:hover { color: var(--paper); }
+.series-entry { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 5px 20px; }
+.series-entry p:not(.series-kicker) { margin-top: 4px; }
+.series-kicker { color: #634316; font: 650 12px/1.3 var(--sans); letter-spacing: .07em; text-transform: uppercase; }
+.series-page .archive-intro .series-kicker { color: var(--gold-light); margin-bottom: 4px; }
+.series-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 25px; }
+.series-grid .archive-group { margin-top: 0; }
+.series-episode-card { margin-top: 8px; padding: 14px; }
+.series-reading { font-size: 14px; }
+.series-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+.series-footer a { color: var(--gold-light); }
+@media (max-width: 575px) {
+  .masthead-inner .brand-type small { letter-spacing: .025em; max-width: 35ch; }
+  .series-grid, .release-with-cover { grid-template-columns: 1fr; gap: 10px; }
+}
+
+.release-preview-note { color: #62451f; font: 650 12px/1.35 var(--sans); margin-top: 5px !important; }
+@media (max-width: 575px) {
+  .release-recent { grid-template-columns: minmax(0, 1fr); }
+}

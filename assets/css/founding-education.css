@@ -1,0 +1,46 @@
+﻿.education-width { max-width: 1060px; }
+.education-index { display: flex; flex-wrap: wrap; gap: 5px 17px; padding: 12px 0; border-bottom: 1px solid var(--rule); font: 600 13px/1.4 var(--sans); }
+.education-index a { padding-block: 4px; }
+.education-section { padding-block: 20px; border-bottom: 1px solid #c9af8a; scroll-margin-top: 10px; }
+.education-section > h2 { font-size: clamp(23px, 3vw, 33px); line-height: 1.15; letter-spacing: -.015em; }
+.education-section h3 { font-size: 19px; line-height: 1.2; }
+.education-lede { margin-top: 6px !important; }
+.publication-entry, .history-note { background: #fffbf2; border: 1px solid #c9af8a; border-left: 3px solid var(--gold); padding: 13px 15px; }
+.publication-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 20px; margin-top: 13px; }
+.publication-entry .education-label { color: #6b4c26; font: 650 12px/1.35 var(--sans); margin-bottom: 4px; }
+.publication-entry h3 { margin-bottom: 5px; }
+.publication-entry p, .history-note p { font-size: 15px; line-height: 1.45; }
+.publication-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 12px; font: 650 14px/1.4 var(--sans); }
+.publication-actions .editorial-button { min-height: 39px; }
+.declaration-reading { max-width: 76ch; margin: 23px auto 18px; }
+.declaration-reading h3 { font-size: 24px; }
+.declaration-subtitle { margin: 3px 0 10px !important; font-style: italic; }
+.declaration-reading .founding { color: var(--ink); font: 17px/1.6 Georgia, serif; }
+.declaration-reading .founding p { margin-bottom: .7em; }
+.history-note { max-width: 76ch; margin: auto; }
+.history-note h3 { margin-bottom: 4px; }
+.history-note p + p { margin-top: 5px; }
+.education-section .colony { margin: 14px 0 5px; font-size: 17px; color: var(--ink); text-transform: none; letter-spacing: 0; border-bottom: 1px solid #d9c9b0; background: none; }
+.education-section .signer-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5px; }
+.education-section .signer { background: #fffbf2; border: 1px solid #c9af8a; border-radius: 0; scroll-margin-top: 10px; }
+.education-section .signer summary { padding: 7px 9px; color: var(--ink); font-size: 15px; }
+.education-section .signer[open] { border-top: 2px solid var(--gold); }
+.education-section .signer-life, .education-section .signer-note { margin: 0 9px 7px; font-size: 14px; line-height: 1.4; }
+.education-section .signer:target { outline: 2px solid #8d6737; outline-offset: 1px; }
+.quotation-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; margin-block: 10px; }
+.quotation-card { background: #fffbf2; border: 1px solid #c9af8a; border-top: 2px solid var(--gold); padding: 11px 13px; margin: 0; }
+.quotation-card blockquote { margin: 0 0 9px; font: italic 19px/1.3 Georgia, serif; }
+.quotation-card figcaption { font: 13px/1.38 var(--sans); }
+.quotation-card figcaption span { display: block; margin-top: 2px; color: #45576a; }
+.quotation-card figcaption p { margin-block: 5px; }
+.education-review, .education-sources, .review-list { font-size: 15px; }
+.education-sources li, .review-list li { margin-bottom: 5px; }
+.review-list li { padding-block: 5px; }
+.education-page .education-footer { padding-inline: max(18px, calc((100% - 1060px) / 2)); }
+@media (max-width: 720px) {
+  .education-section .signer-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .publication-entry, .quotation-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 380px) {
+  .education-section .signer-grid { grid-template-columns: 1fr; }
+}

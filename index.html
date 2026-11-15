@@ -1,290 +1,244 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The AMC Liberty & Union Alliance</title>
-    <style>
-        body {
-            background-color: #0d1b2a;
-            color: #ffffff;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-        }
-        header {
-            background-color: #1b263b;
-            border-bottom: 4px solid #e0a96d;
-            padding: 40px 20px;
-            text-align: center;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2.6rem;
-            color: #ffffff;
-            font-weight: 700;
-        }
-        header p {
-            margin: 10px 0 0 0;
-            font-size: 1.2rem;
-            color: #e0a96d;
-            font-style: italic;
-        }
-        .container {
-            max-width: 1100px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-        .section-box {
-            background-color: #1b263b;
-            border: 1px solid #415a77;
-            border-radius: 6px;
-            padding: 30px;
-            margin-bottom: 35px;
-        }
-        h2.section-title {
-            color: #e0a96d;
-            margin-top: 0;
-            border-bottom: 2px solid #415a77;
-            padding-bottom: 8px;
-            font-size: 1.6rem;
-        }
-        p.highlight-text {
-            font-size: 1.1rem;
-            line-height: 1.7;
-            color: #e2e8f0;
-        }
-        .track-list {
-            margin: 20px 0 0 0;
-            padding-left: 20px;
-        }
-        .track-list li {
-            margin-bottom: 15px;
-        }
-        .track-list strong {
-            color: #e0a96d;
-        }
-        .grid-layout {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 30px;
-        }
-        @media (min-width: 768px) {
-            .grid-layout {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-        .card {
-            background-color: #1b263b;
-            border: 1px solid #415a77;
-            border-radius: 6px;
-            padding: 25px;
-        }
-        .card h3 {
-            color: #e0a96d;
-            margin-top: 0;
-            border-bottom: 1px solid #415a77;
-            padding-bottom: 8px;
-        }
-        .document-link {
-            display: block;
-            background-color: #0d1b2a;
-            border: 1px solid #415a77;
-            color: #ffffff;
-            padding: 12px 15px;
-            margin-top: 12px;
-            border-radius: 4px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.2s ease;
-        }
-        .document-link:hover {
-            background-color: #e0a96d;
-            color: #0d1b2a;
-            border-color: #e0a96d;
-        }
-        .media-gallery {
-            margin-top: 20px;
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-        .gallery-img {
-            width: 100%;
-            max-width: 100%;
-            height: auto;
-            border: 1px solid #415a77;
-            border-radius: 4px;
-        }
-        .action-btn {
-            display: inline-block;
-            background-color: #b22222;
-            color: white;
-            padding: 12px 24px;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 4px;
-            margin-top: 15px;
-            transition: background 0.2s;
-        }
-        .action-btn:hover {
-            background-color: #ffffff;
-            color: #b22222;
-        }
-        .youtube-box {
-            background-color: #0d1b2a;
-            border: 1px solid #415a77;
-            padding: 25px;
-            border-radius: 6px;
-            text-align: center;
-        }
-        .youtube-feed-placeholder {
-            margin-top: 20px;
-            background-color: #1b263b;
-            border: 1px dashed #e0a96d;
-            padding: 20px;
-            border-radius: 4px;
-            color: #cbd5e1;
-        }
-        footer {
-            background-color: #0b132b;
-            border-top: 1px solid #415a77;
-            padding: 40px 20px;
-            margin-top: 60px;
-            text-align: center;
-            font-size: 0.85rem;
-            color: #a5a5a5;
-        }
-        .disclaimer-box {
-            max-width: 800px;
-            margin: 20px auto 0 auto;
-            line-height: 1.6;
-            padding: 15px;
-            border: 1px dashed #415a77;
-            background-color: #0d1b2a;
-            text-align: left;
-        }
-    </style>
+    <title>The AMC Liberty &amp; Union Alliance</title>
+    <meta name="description" content="The AMC Liberty &amp; Union Alliance keeps a public record of local filings in Northern Michigan beside the Declaration of Independence, the Constitution, and the Bill of Rights.">
+    <meta name="organization" content="The AMC Liberty &amp; Union Alliance">
+    <meta name="organization-role" content="Independent, non-partisan constitutional awareness and civic watchdog organization">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/alliance.css">
+    <link rel="stylesheet" href="assets/css/editorial.css">
+<link rel="stylesheet" href="assets/css/alliance-brand.css">
 </head>
-<body>
+<body class="editorial-home" data-organization="AMC Liberty &amp; Union" data-role="independent-nonpartisan-civic-watchdog">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-
-    <header>
-        <h1>The AMC Liberty & Union Alliance</h1>
-        <p>"Liberty and Union, now and forever, one and inseparable." — Regional Public Oversight</p>
-    </header>
-
-
-    <div class="container">
-   <!-- Declaration of Intent Section -->
-        <div class="section-box">
-            <h2 class="section-title">Declaration of Intent</h2>
+<header class="editorial-masthead"><div class="editorial-width masthead-inner">
+<a class="brand" href="index.html"><span class="star" aria-hidden="true"></span><span class="brand-type"><span class="brand-prefix">AMC</span> <strong>Liberty &amp; Union</strong> <span class="brand-suffix">Alliance</span><small>Constitutional Education · Independent Research · Public Oversight</small></span></a>
+<nav class="desktop-editorial-nav" aria-label="Primary"><a href="index.html" aria-current="page">Home</a><a href="#intent">The Alliance</a><a href="Vault/index.html">Education</a><a href="#submissions">Research &amp; Publications</a><a href="research-archive.html">Historical Archive</a></nav>
+<details class="mobile-editorial-nav"><summary>Menu</summary><nav aria-label="Primary"><a href="index.html" aria-current="page">Home</a><a href="#intent">The Alliance</a><a href="Vault/index.html">Education</a><a href="#submissions">Research &amp; Publications</a><a href="research-archive.html">Historical Archive</a></nav></details>
+</div></header>
+<main id="main">
+<section class="editorial-hero" aria-labelledby="hero-title">
+<div class="hero-art" aria-hidden="true"><div class="hero-capitol"></div><div class="hero-document"></div></div>
+<div class="editorial-width hero-content">
+<h1 id="hero-title">Understanding<br>Our Republic.<em>Protecting Its Principles.</em></h1>
+<p>Historical research, constitutional education,<br class="desktop-break"> and government accountability.</p>
+<a class="editorial-button" href="#intent">Explore the Alliance <span aria-hidden="true">→</span></a>
+</div></section>
+<section class="release-band" aria-labelledby="latest-publications-title"><div class="editorial-width">
+<h2 class="ruled" id="latest-publications-title">Latest Publications</h2>
+<div id="latest-releases"><div class="release-lead release-empty">
+<div><h3>Explore Alliance research and education</h3><p>New releases will appear here as their publication dates are confirmed. Browse the original filings and educational collection in the meantime.</p>
+<div class="release-links"><a href="research-archive.html">Browse research</a><a href="Vault/index.html">Explore founding documents</a></div></div>
+</div></div></div></section>
+<section class="editorial-principles" aria-label="Foundational principles"><div class="principles-inner"><article><span class="principle-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M24 8v31m-11 3h22M7 15h34M13 15 6 30h14zM35 15l-7 15h14z"/><circle cx="24" cy="11" r="3"/></svg></span><h3>Liberty</h3><p>Defending the foundational principles of individual freedom.</p></article><article><span class="principle-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m5 16 19-10 19 10ZM7 40h34M10 36h28M13 20v13m7-13v13m8-13v13m7-13v13"/></svg></span><h3>Constitutional Government</h3><p>Promoting government bound by constitutional limitations.</p></article><article><span class="principle-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M24 14c-6-5-12-5-18-3v25c6-2 12-2 18 3 6-5 12-5 18-3V11c-6-2-12-2-18 3Zm0 0v25M10 18q5-2 10 1m-10 6q5-2 10 1m-10 6q5-2 10 1m8-14q5-3 10-1m-10 8q5-3 10-1m-10 8q5-3 10-1"/></svg></span><h3>Historical Understanding</h3><p>Learning from America’s past to better understand its present and future.</p></article><article><span class="principle-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M24 6c5 4 11 5 16 6v11c0 10-7 16-16 20-9-4-16-10-16-20V12c5-1 11-2 16-6Z"/><path fill="currentColor" d="m24 15 2 6 7 1-5 4 1 7-5-4-5 4 1-7-5-4 7-1Z"/></svg></span><h3>Government Accountability</h3><p>Encouraging transparency, responsible governance, and informed public oversight.</p></article></div></section>
+<div class="editorial-features"><div class="editorial-width editorial-pair">
+<section aria-labelledby="research-feature"><h2 class="ruled" id="research-feature">Featured Research</h2>
+<article class="editorial-feature"><img src="assets/images/assembly.webp" alt="Historical photograph of the Assembly Room at Independence Hall" width="600" height="390"><div>
+<h3>Fiscal Protections for Vehicle-Tracking Infrastructure</h3><p>The East Bay Charter Township proposal on the township’s camera contract and fiscal oversight.</p><a class="editorial-button" href="Grand-Traverse-County/East-Bay-Township/East Bay Township - Anti Flock Brief - Augustus Chell.pdf">Read the Brief <span aria-hidden="true">→</span></a>
+</div></article></section>
+<section aria-labelledby="education-feature"><h2 class="ruled" id="education-feature">Educational Content</h2>
+<article class="editorial-feature"><img src="assets/images/bell.webp" alt="Archival photograph of the Liberty Bell at Independence Hall" width="600" height="390"><div>
+<h3>America’s Founding Texts</h3><p>Read the Declaration of Independence, the Constitution article by article, and the Bill of Rights.</p><a class="editorial-button" href="Vault/index.html">Explore the Texts <span aria-hidden="true">→</span></a><a class="series-home-link" href="Vault/american-liberty.html">American Liberty series →</a>
+</div></article></section>
+</div></div>
+<div class="editorial-publications"><div class="editorial-width editorial-pair">
+<section aria-labelledby="publications-title"><h2 class="ruled" id="publications-title">Historical Filings</h2>
+<ul class="publication-rows"><li><span>Proposal</span><a href="Grand-Traverse-County/East-Bay-Township/East Bay Township - Anti Flock Brief - Augustus Chell.pdf">East Bay Township policy proposal</a><time datetime="2026-10-12">October 12, 2026</time></li><li><span>Brief</span><a href="Grand-Traverse-County/Grand Traverse County - Anti Flock Brief - Augustus Chell 10-7-26.pdf">Grand Traverse County Anti-Flock brief</a><time datetime="2026-10-07">October 7, 2026</time></li><li><span>Brief</span><a href="Antrim-County/Antrim County - Anti Flock Brief - Augustus Chell 10-1-26.pdf">Antrim County Anti-Flock brief</a><time datetime="2026-10-01">October 1, 2026</time></li></ul><a class="text-cta" href="#submissions">View All Meeting Records <span aria-hidden="true">→</span></a></section>
+<section class="archive-teaser" aria-labelledby="archive-title"><h2 id="archive-title">Explore the Historical Archive</h2><p>Browse original filings, meeting records,<br class="desktop-break"> press coverage, and founding documents.</p><a class="editorial-button editorial-button-dark" href="research-archive.html">Browse the Archive <span aria-hidden="true">→</span></a></section>
+</div></div>
+<details class="record-disclosure" open><summary class="editorial-width">Read the Alliance record and browse all filings</summary><div class="editorial-width record-content">
+<div class="record-pair">
+<section class="callout" id="intent" aria-labelledby="intent-title">
+            <h2 class="section-title" id="intent-title">Declaration of Intent</h2>
+<p>AMC Liberty &amp; Union Alliance is an independent civic education and government-oversight initiative founded by Augustus Chell.</p>
+            <p class="tagline">A public record kept by concerned Americans, set beside the founding principles of liberty.</p>
+        <p class="identity">Independent, non-partisan constitutional awareness and civic watchdog organization.</p>
+        <p class="webster">“Liberty and Union, now and forever, one and inseparable.” — Daniel Webster</p><p>Our fundamental human rights do not originate from ink on parchment. They are inherent, natural, and born within us. The supreme compacts of our history—the Declaration of Independence, the United States Constitution, and the Bill of Rights—do not grant us liberty. Instead, they serve as defensive barriers, engineered to safeguard our natural-born rights against centralized overreach. Paper boundaries remain holding lines only so long as the Sovereign People actively hold, defend, and enforce the original intent of those texts.</p>
+            <p>The Alliance keeps this record to show that speaking out is a right people already hold, and that using it is possible. To stand up for what one believes, in a public meeting and in a public filing, is a duty that comes with those principles. The shared aim is liberty.</p>
+            <p>The pages are also here to remember the sacrifices of the people who pledged their lives, their fortunes, and their honor, and to unite readers behind that inheritance. Beside those names sit the lessons of history and the laws that govern life now, local and national, so they can be read in the open.</p>
+            <p class="sign-off">Stated for the Alliance by Augustus Melvin Chell.</p>
+<details id="earlier-declaration"><summary>Earlier Declaration of Intent and areas of work</summary>
             <p class="highlight-text">
-                The AMC Liberty & Union Alliance is established as a non-partisan, independent forum for jurisdictional oversight, public record preservation, and constitutional education [image_Aw0w8M.png].
+                The AMC Liberty &amp; Union Alliance is established as a non-partisan, independent forum for jurisdictional oversight, public record preservation, and constitutional education.
             </p>
             <p>
-                Our mission rests upon a singular, foundational truth: <strong>Our fundamental human rights do not originate from ink on parchment.</strong> They are inherent, natural, and born within us [image_Aw0w8M.png]. The supreme compacts of our history—the Declaration of Independence, the United States Constitution, and the Bill of Rights—do not grant us liberty [image_Aw0w8M.png]. Instead, they serve as defensive barriers, engineered to safeguard our natural-born rights against centralized overreach [image_Aw0w8M.png].
+                Our mission rests upon a singular, foundational truth: <strong>Our fundamental human rights do not originate from ink on parchment.</strong> They are inherent, natural, and born within us. The supreme compacts of our history—the Declaration of Independence, the United States Constitution, and the Bill of Rights—do not grant us liberty. Instead, they serve as defensive barriers, engineered to safeguard our natural-born rights against centralized overreach.
             </p>
             <p>
-                However, paper boundaries are inherently fragile [image_Aw0w8M.png]. They possess no automatic enforcement mechanisms [image_Aw0w8M.png]. They remain holding lines only so long as the Sovereign People actively hold, defend, and enforce the original intent of those texts [image_Aw0w8M.png]. To lose sight of this intent is to lose liberty itself [image_Aw0w8M.png]. It is our solemn civic duty to stand as the living guardians of our heritage [image_Aw0w8M.png].
+                However, paper boundaries are inherently fragile. They possess no automatic enforcement mechanisms. They remain holding lines only so long as the Sovereign People actively hold, defend, and enforce the original intent of those texts. To lose sight of this intent is to lose liberty itself. It is our solemn civic duty to stand as the living guardians of our heritage.
             </p>
             
-            <p style="margin-top: 25px; font-weight: bold; color: #e0a96d;">To fulfill this obligation, the Alliance operates across three distinct operational tracks:</p>
+            <p>To fulfill this obligation, the Alliance operates across three distinct operational tracks:</p>
             <ul class="track-list">
-                <li><strong>Historical & Statutory Foundations:</strong> Executing deep-dive analyses into constitutional history, foundational principles, and federal frameworks to track where centralized mandates override local autonomy [image_Aw0w8M.png].</li>
-                <li><strong>National Legislative Tracking:</strong> Monitoring macro-level legislation—such as international procurement acts and sweeping federal statutory changes—to trace how macro-level policies quietly compromise sovereign interests [image_Aw0w8M.png].</li>
-                <li><strong>Local Jurisdictional Action:</strong> Deploying direct public oversight within our regional township and county board chambers [image_Aw0w8M.png]. By compiling localized field dossiers, filing precise public record metrics, and issuing technical brief challenges on local soil, we return the power of enforcement to the hands of regional citizens [image_Aw0w8M.png].</li>
+                <li><strong>Historical &amp; Statutory Foundations:</strong> Executing deep-dive analyses into constitutional history, foundational principles, and federal frameworks to track where centralized mandates override local autonomy.</li>
+                <li><strong>National Legislative Tracking:</strong> Monitoring macro-level legislation—such as international procurement acts and sweeping federal statutory changes—to trace how macro-level policies quietly compromise sovereign interests.</li>
+                <li><strong>Local Jurisdictional Action:</strong> Deploying direct public oversight within our regional township and county board chambers. By compiling localized field dossiers, filing precise public record metrics, and issuing technical brief challenges on local soil, we return the power of enforcement to the hands of regional citizens.</li>
             </ul>
-        </div>
+        </details>
+        </section>
+<section class="panel" id="archive" aria-labelledby="archive-index-title"><h2 class="section-title" id="archive-index-title">Historical Archive</h2>
+<p>Browse the meeting chronologies and open the original briefs, testimony, and handouts from each jurisdiction.</p>
+<ul class="archive-links"><li><a href="research-archive.html">Research and government source archive</a></li><li><a href="Grand-Traverse-County/index.html">Grand Traverse County docket</a></li>
+<li><a href="Antrim-County/index.html">Antrim County docket</a></li>
+<li><a href="Grand-Traverse-County/East-Bay-Township/index.html">East Bay Charter Township docket</a></li>
+<li><a href="Vault/index.html">Constitutional reading room</a></li></ul></section>
+</div>
+<section class="panel" id="submissions" aria-labelledby="submissions-title">
+            <h2 class="section-title" id="submissions-title">Local meeting records</h2>
+            <p class="lede">Browse briefs, handouts, and prepared texts of delivered public remarks by meeting date and government body. The dockets describe filing status where it is established.</p>
 
+            <h3 class="place-title"><a href="Grand-Traverse-County/index.html">Grand Traverse County</a></h3>
+            <ul class="filing-list">
+                <li>
+                    <p class="meta">16 September 2026 · Board of Commissioners</p>
+                    <a class="filing-name" href="Grand-Traverse-County/Augustus Chell - Anti-Flock Brief - Augustus Chell 9-16-26.pdf" target="_blank" rel="noopener noreferrer">Anti-Flock Brief</a>
+                    <p class="filing-why">Written brief on township license-plate cameras that use county dispatch, servers, and terminals.</p>
+                </li>
+                <li>
+                    <p class="meta">7 October 2026 · Board of Commissioners</p>
+                    <a class="filing-name" href="Grand-Traverse-County/Grand Traverse County - Anti Flock Brief - Augustus Chell 10-7-26.pdf" target="_blank" rel="noopener noreferrer">Grand Traverse County — Anti-Flock Brief</a>
+                    <p class="filing-why">Twelve-page brief asking the board to refer county use of the cameras to civil counsel, under MCL 46.11(l).</p>
+                </li>
+                <li>
+                    <p class="meta">7 October 2026 · Board of Commissioners</p>
+                    <a class="filing-name" href="Grand-Traverse-County/Grand Traverse County Speech - Anti-Flock - Augustus Chell 10-7-26.pdf" target="_blank" rel="noopener noreferrer">Grand Traverse County Speech — Anti-Flock</a>
+                    <p class="filing-why">Prepared text for public remarks delivered by Augustus Chell to the Grand Traverse County Board of Commissioners.</p>
+                </li>
+                <li>
+                    <p class="meta">7 October 2026 · Board of Commissioners</p>
+                    <a class="filing-name" href="Grand-Traverse-County/Handout Grand Traverse County - Anti-Flock - Augustus Chell 10-7-26.pdf" target="_blank" rel="noopener noreferrer">Handout, Grand Traverse County — Anti-Flock</a>
+                    <p class="filing-why">Four-page summary placed with the commissioner packets.</p>
+                </li>
+            </ul>
 
-        <!-- National Constitutional Analysis Section -->
-        <div class="section-box">
-            <h2 class="section-title">National Constitutional Analysis</h2>
-            <div class="youtube-box">
-                <h3 style="color: #e0a96d; margin-top: 0;">Alliance Broadcast Feed</h3>
-                <p>National analysis and constitutional briefings are hosted live on our official channel repository [image_ncq_h9.png].</p>
-                
-                <div class="youtube-feed-placeholder">
-                    <h4 style="margin: 0 0 10px 0; color: #ffffff;">📡 Broadcast Archive Status</h4>
-                    <p style="margin: 0; font-size: 0.9rem; font-style: italic;">
-                        This module anchors your live updates. Click below to enter the channel to view active streams, legislative tracking breakdowns, and town hall records.
-                    </p>
-                </div>
-                
-                <a href="https://youtube.com/@TheAMCLibertyUnionAlliance" target="_blank" class="btn">Open YouTube Channel →</a>
+            <h3 class="place-title"><a href="Antrim-County/index.html">Antrim County</a></h3>
+            <ul class="filing-list">
+                <li>
+                    <p class="meta">17 September 2026 · Board of Commissioners, Bellaire</p>
+                    <a class="filing-name" href="Antrim-County/Antrim County - Anti Flock Brief - Augustus Chell 9-17-26.pdf" target="_blank" rel="noopener noreferrer">Antrim County — Anti-Flock Brief</a>
+                    <p class="filing-why">Written brief on cameras already operating in the county, including the Eastport camera on M-88.</p>
+                </li>
+                <li>
+                    <p class="meta">1 October 2026 · Board of Commissioners, Bellaire</p>
+                    <a class="filing-name" href="Antrim-County/Antrim County - Anti Flock Brief - Augustus Chell 10-1-26.pdf" target="_blank" rel="noopener noreferrer">Antrim County — Anti-Flock Brief</a>
+                    <p class="filing-why">Seven-page brief asking the board to refer county property and county labor used for the cameras to civil counsel.</p>
+                </li>
+                <li>
+                    <p class="meta">1 October 2026 · Board of Commissioners, Bellaire</p>
+                    <a class="filing-name" href="Antrim-County/Antrim County Speech Anti-Flock.pdf" target="_blank" rel="noopener noreferrer">Antrim County Speech — Anti-Flock</a>
+                    <p class="filing-why">Prepared text for public remarks delivered by Augustus Chell to the Antrim County Board of Commissioners.</p>
+                </li>
+                <li>
+                    <p class="meta">1 October 2026 · Board of Commissioners, Bellaire</p>
+                    <a class="filing-name" href="Antrim-County/Handout Antrim County - Anti Flock - Augustus Chell 10-1-26.pdf" target="_blank" rel="noopener noreferrer">Handout, Antrim County — Anti-Flock</a>
+                    <p class="filing-why">Three-page summary left for the board.</p>
+                </li>
+            </ul>
+
+            <h3 class="place-title"><a href="Grand-Traverse-County/East-Bay-Township/index.html">East Bay Charter Township</a></h3>
+            <ul class="filing-list">
+                <li>
+                    <p class="meta">12 October 2026 · Board of Trustees</p>
+                    <a class="filing-name" href="Grand-Traverse-County/East-Bay-Township/East Bay Township - Anti Flock Brief - Augustus Chell.pdf" target="_blank" rel="noopener noreferrer">Policy Proposal: Fiscal Protections and Regulations for Automated Vehicle-Tracking Infrastructure</a>
+                    <p class="filing-why">Cover letter and brief asking the township to place its camera contract on the November agenda, under MCL 42.27.</p>
+                </li>
+                <li>
+                    <p class="meta">12 October 2026 · Board of Trustees</p>
+                    <a class="filing-name" href="Grand-Traverse-County/East-Bay-Township/East Bay Charter Township Speech - Augustus Chell.pdf" target="_blank" rel="noopener noreferrer">East Bay Charter Township Speech</a>
+                    <p class="filing-why">Prepared text for public remarks delivered by Augustus Chell to the East Bay Charter Township Board of Trustees, making the same November request.</p>
+                </li>
+            </ul>
+        </section>
+<section class="panel" id="news" aria-labelledby="news-title">
+            <h2 class="section-title" id="news-title">In the news</h2>
+            <p>Each headline is kept with the county it covers. The county page holds the link to the report.</p>
+            <div class="grid grid-2">
+                <article class="card">
+                    <p class="meta">Traverse City Record-Eagle · 9 October 2026 · page 5A</p>
+                    <h3>Flock Cameras Land on GT Board's Radar</h3>
+                    <p>Aly Kleidon’s print report on the Grand Traverse County board. The county record includes reporting references and attributed public remarks.</p>
+                    <a class="doc-link" href="Grand-Traverse-County/index.html#press">Open this headline in the Grand Traverse record</a>
+                </article>
+                <article class="card">
+                    <p class="meta">UpNorthLive · 1 October 2026</p>
+                    <h3>Crowd packs Antrim County commissioners meeting as Flock camera debate intensifies</h3>
+                    <p>Kaitlyn Devitt’s report for WPBN-WGTU on the Bellaire meeting. The county page links to the story as published.</p>
+                    <a class="doc-link" href="Antrim-County/index.html#upnorthlive">Open this headline in the Antrim record</a>
+                </article>
             </div>
-            
-            <div style="margin-top: 30px;">
-                <span style="background-color: #b22222; color: white; padding: 3px 8px; font-size: 0.75rem; font-weight: bold; border-radius: 3px; text-transform: uppercase;">U.S. Regional Briefing</span>
-                <h3 style="color: #ffffff; margin-top: 10px; margin-bottom: 5px;">Deconstructing Federal Statutory Overreach</h3>
-                <p style="margin-top: 0; color: #cbd5e1;">Reviewing macro-level legislation—including Section 219 of the National Defense Authorization Act (NDAA)—to track foreign procurement actions and economic interventions that compromise sovereign national interests [image_ncq_h9.png].</p>
-            </div>
-        </div>
-
-
-        <!-- Core Covenants Vault Section -->
-        <div class="section-box">
-            <h2 class="section-title">The Core Covenants of Liberty</h2>
-            <p>Access primary foundational source documentation preserved within our secure repository:</p>
-            <div style="max-width: 450px;">
-                <a class="document-link" href="Vault/Declaration of Independence - AMC.pdf" target="_blank">📄 The Declaration of Independence (PDF)</a>
-            </div>
-        </div>
-
-
-        <!-- Local Jurisdictional Action Grid Section -->
-        <div class="section-box">
-            <h2 class="section-title">Local Jurisdictional Action</h2>
-            <p style="margin-bottom: 25px;">Review the specific technical briefs, public logs, and local dossiers filed across regional county seats:</p>
-            
-            <div class="grid-layout">
-                
-                <!-- Grand Traverse County Column -->
-                <div class="card">
-                    <h3>GT Field Dossier</h3>
-                    <p style="font-size: 0.9rem; color: #cbd5e1; margin-bottom: 20px;">Grand Traverse County — Tracking surveillance parameters and infrastructure defunding under MCL 46.11(l).</p>
-                    
-                    <a class="document-link" href="Grand-Traverse-County/Augustus Chell - Anti-Flock Brief - Augustus Chell 9-16-26 (1).pdf" target="_blank">📋 Anti-Flock Brief (9-16-26)</a>
-                    <a class="document-link" href="Grand-Traverse-County/Grand Traverse County - Anti Flock Brief - Augustus Chell 10-7-26 (1).pdf" target="_blank">📋 Anti-Flock Brief (10-7-26)</a>
-                    <a class="document-link" href="Grand-Traverse-County/Grand Traverse County Speech - Anti-Flock - Augustus Chell 10-7-26 (1).pdf" target="_blank">🗣️ Anti-Flock Public Speech</a>
-                    <a class="document-link" href="Grand-Traverse-County/Handout Grand Traverse County - Anti-Flock - Augustus Chell 10-7-26 (1).pdf" target="_blank">📁 Public Handout Packet</a>
-                    
-                    <h4 style="color: #e0a96d; margin: 25px 0 10px 0; border-top: 1px solid #415a77; padding-top: 15px;">📰 Record-Eagle Press Archives</h4>
-                    <div class="media-gallery">
-                        <img class="gallery-img" src="Grand-Traverse-County/Record-Eagle-Headline.jpg" alt="Record Eagle Headline">
-                        <img class="gallery-img" src="Grand-Traverse-County/Record-Eagle-Text.jpg" alt="Record Eagle Text Material">
+        </section>
+<section class="panel" id="founding" aria-labelledby="founding-title">
+            <h2 class="section-title" id="founding-title">Founding texts</h2>
+            <p>The local filings are read against these texts. The archive holds the Declaration of Independence, the Constitution set out article by article, and the Bill of Rights.</p>
+            <div class="grid grid-2">
+                <div>
+                    <a class="doc-link" href="Vault/index.html#declaration">Declaration of Independence</a>
+                    <a class="doc-link" href="Vault/index.html#constitution">Constitution, article by article</a>
+                    <a class="doc-link" href="Vault/index.html#bill-of-rights">Bill of Rights</a>
+                    <div class="doc-actions">
+                        <a class="doc-link" href="Vault/Declaration of Independence - AMC.pdf" target="_blank" rel="noopener noreferrer">View the Declaration</a>
                     </div>
                 </div>
-
-
-                <!-- Antrim County Column -->
-                <div class="card">
-                    <h3>Antrim Field Dossier</h3>
-                    <p style="font-size: 0.9rem; color: #cbd5e1; margin-bottom: 20px;">Antrim County — Dismantling segmented procurement networks and budget oversight under MCL 46.11(m).</p>
-                    
-                    <a class="document-link" href="Antrim-County/Antrim County - Anti Flock Brief - Augustus Chell 10-1-26 (1).pdf" target="_blank">📋 Anti-Flock Brief (10-1-26)</a>
-                    <a class="document-link" href="Antrim-County/Antrim County Speech Anti-Flock.pdf" target="_blank">🗣️ Anti-Flock Public Speech</a>
-                    <a class="document-link" href="Antrim-County/Handout Antrim County - Anti Flock - Augustus Chell 10-1-26 (1).pdf" target="_blank">📁 Public Handout Packet</a>
-                </div>
-
-
+                <p class="meta">The earlier national-analysis overview identified foreign procurement and economic intervention as Alliance research topics. Local briefs refer to Section 219 of the National Defense Authorization Act when discussing federal procurement alongside county purchasing. That reference appears in the filings.</p>
             </div>
-        </div>
-
-
-    </div>
-
-
-    <!-- Free-tier, Compliance-Safe Footer -->
-    <footer>
-        <p>&copy; 2026 The AMC Liberty & Union Alliance. Regional public record preservation and constitutional awareness.</p>
-        <div class="disclaimer-box">
-            <strong>ADMINISTRATIVE WATCHDOG DISCLAIMER:</strong> This website is an independent educational civic forum and research repository powered entirely via zero-cost citizen volunteer efforts. To maintain complete alignment with the Michigan Campaign Finance Act (MCFA), this platform operates at a true zero capital expenditure threshold ($0.00) using free public hosting architecture. This platform does not solicit contributions, does not make expenditures, and does not engage in express advocacy or electioneering on behalf of any political office or upcoming ballot question. The informational briefs and statute research presented here serve purely educational public utility roles and do not constitute formal legal counsel.
-        </div>
-    </footer>
-
-
-</body>
-</html>
+        </section>
+<section class="panel" id="channel" aria-labelledby="channel-title">
+<h2 class="section-title" id="channel-title">Alliance YouTube channel</h2>
+<p>Follow The AMC Liberty &amp; Union Alliance on YouTube for future American Liberty videos. Explore the series and its founding documents here.</p>
+<p><a href="https://www.youtube.com/@TheAMCLibertyUnionAlliance">Visit the official YouTube channel</a> · <a href="Vault/american-liberty.html">Explore American Liberty</a></p>
+</section>
+<section class="panel" id="notices" aria-labelledby="notices-title">
+            <h2 class="section-title" id="notices-title">Alliance notices</h2>
+            <p class="lede">A short note goes out when a new filing is posted. Leave an address if you follow these meetings.</p>
+            <p class="meta">Notice signup is currently unavailable.</p><form class="notice-form" id="alliance-notices" method="post" action="#" novalidate>
+                <p class="notice-honey" aria-hidden="true">
+                    <label for="alliance-company">Company</label>
+                    <input id="alliance-company" name="_honey" type="text" tabindex="-1" autocomplete="off">
+                </p>
+                <div class="notice-grid">
+                    <p>
+                        <label for="alliance-name">Name</label>
+                        <input id="alliance-name" name="name" type="text" autocomplete="name" required>
+                    </p>
+                    <p>
+                        <label for="alliance-email">Email</label>
+                        <input id="alliance-email" name="email" type="email" autocomplete="email" required>
+                    </p>
+                    <p>
+                        <label for="alliance-county">Meetings you follow</label>
+                        <select id="alliance-county" name="county">
+                            <option value="Grand Traverse County">Grand Traverse County</option>
+                            <option value="Antrim County">Antrim County</option>
+                            <option value="East Bay Township">East Bay Township</option>
+                            <option value="More than one">More than one</option>
+                        </select>
+                    </p>
+                </div>
+                <button class="btn" type="submit" disabled>Receive notices</button>
+                <p class="notice-status" id="alliance-notices-status" role="status"></p>
+                <p class="meta">Notes go out when a filing is posted. The address is used only for those notes. Nothing is collected as a contribution.</p>
+            </form>
+        </section>
+</div>
+</main>
+<footer class="editorial-footer"><div class="editorial-width footer-inner">
+<a class="brand" href="index.html"><span class="star" aria-hidden="true"></span><span class="brand-type"><span class="brand-prefix">AMC</span> <strong>Liberty &amp; Union</strong> <span class="brand-suffix">Alliance</span><small>Constitutional Education · Independent Research · Public Oversight</small></span></a><div class="footer-center"><nav aria-label="Footer"><a href="index.html">Home</a><a href="#intent">The Alliance</a><a href="Vault/index.html">Education</a><a href="#submissions">Research &amp; Publications</a><a href="research-archive.html">Historical Archive</a></nav>
+<p class="footer-motto">“Liberty and Union, now and forever, one and inseparable.” — Daniel Webster</p>
+        <p>&copy; 2026 The AMC Liberty &amp; Union Alliance. An independent, non-partisan constitutional awareness and civic watchdog organization.</p>
+        <p>The Alliance provides civic education and preserves public filings and independent research. It does not solicit contributions or endorse candidates or ballot questions through this site. The briefs and notes are for educational use and do not constitute legal advice.</p>
+    
+</div><a class="channel-footer" href="https://www.youtube.com/@TheAMCLibertyUnionAlliance" aria-label="The AMC Liberty &amp; Union Alliance on YouTube"><span aria-hidden="true">▶</span> YouTube</a>
+</div><div class="editorial-width"><details class="photo-credits"><summary>Image credits</summary><ul>
+<li><a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">U.S. Capitol west front</a>, Architect of the Capitol, U.S. public domain. Cropped and color graded.</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States,_page_1.jpg">Constitution, page 1</a>, National Archives, U.S. public domain. Cropped and angled.</li>
+<li><a href="https://www.loc.gov/pictures/item/2016799908/">Independence Hall Assembly Room</a>, <a href="https://www.loc.gov/item/2016816076/">Liberty Bell</a>, and <a href="https://www.loc.gov/pictures/item/2016806815/">Independence Hall from Independence Square</a>, Detroit Publishing Co., Library of Congress. Public-domain photographs, cropped for display.</li>
+</ul></details></div></footer>
+<script src="assets/js/editorial-nav.js"></script><script src="assets/js/releases.js"></script><script src="assets/js/latest-publications.js"></script>
+<script src="assets/js/alliance-list.js"></script>
+</body></html>
