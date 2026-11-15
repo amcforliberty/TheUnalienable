@@ -1,0 +1,34 @@
+.oversight-feature figure { margin: 0; min-width: 0; }
+.oversight-feature figcaption { margin-top: 4px; font: italic 11px/1.4 var(--sans); color: #bac8d3; }
+.oversight-feature figcaption a { color: inherit; text-decoration: none; }
+.oversight-feature figcaption a:hover, .oversight-feature figcaption a:focus-visible { text-decoration: underline; }
+.home-series a:not(.editorial-button) { color: var(--gold-light); }
+.editorial-features .feature-label { color: var(--gold-light); }
+.feature-label { font: 650 12px/1.35 var(--sans); }
+.oversight-feature > div .feature-label { margin: 0 0 4px; }
+.home-series { margin-top: 15px; }
+.home-series h3 { font-size: clamp(21px, 2vw, 27px); line-height: 1.15; }
+.home-series > p { margin-top: 5px; line-height: 1.35; }
+.home-series-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 13px; margin: 9px 0 12px; font: 650 13px/1.35 var(--sans); }
+.home-series-links .editorial-button { min-height: 36px; padding: 6px 10px; }
+.home-video-card { display: grid; grid-template-columns: minmax(88px, .65fr) minmax(0, 1.35fr); align-items: start; gap: 10px; padding: 10px; background: #102b43; border: 1px solid #9b794a; }
+.home-video-without-image { grid-template-columns: 1fr; }
+.home-video-card img { display: block; width: 100%; height: auto; aspect-ratio: 1.55; object-fit: cover; }
+.home-video-card h4 { margin: 2px 0; font-size: 16px; line-height: 1.2; }
+.home-video-card p:not(.feature-label) { margin-bottom: 4px; font-size: 14px; line-height: 1.3; }
+.home-video-card a { font-size: 13px; }
+.series-episode-card[hidden] { display: none; }
+
+.alliance-intent-heading { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 20px; border-bottom: 1px solid #c6a576; padding: 0 0 12px; }
+.alliance-intent-heading h2 { font-size: clamp(26px, 3.2vw, 37px); line-height: 1.12; }
+.alliance-intent-heading blockquote { margin: 0; padding: 10px 14px; border-left: 3px solid var(--gold); background: #fffbf2; font: italic clamp(18px, 2vw, 25px)/1.3 Georgia, serif; }
+.alliance-intent-heading cite { display: block; margin-top: 5px; font: 650 13px/1.25 var(--sans); }
+.alliance-prose { max-width: 72ch; margin-top: 12px; font-size: 16px; line-height: 1.55; }
+.alliance-prose > p + p, .alliance-prose details p + p { margin-top: 8px; }
+.alliance-prose .sign-off { font: italic 15px/1.4 Georgia, serif; }
+.alliance-prose details { margin-block: 12px; padding: 7px 12px; background: #fffbf2; border: 1px solid #c6a576; }
+.alliance-prose summary { padding-block: 4px; cursor: pointer; font-weight: 700; }
+.alliance-intent-heading > div > p:last-child { font-size: 15px; line-height: 1.45; }
+@media (max-width: 575px) {
+  .alliance-intent-heading { grid-template-columns: 1fr; gap: 10px; }
+}

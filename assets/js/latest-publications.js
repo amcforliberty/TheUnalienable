@@ -5,6 +5,7 @@
 
   const publicationCategories = new Set([
     'American Liberty episode',
+    'Educational episode',
     'Legislative brief',
     'Budgetary brief',
     'Independent policy review',
