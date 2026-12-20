@@ -30,7 +30,7 @@
   }
 
   function validEntry(release) {
-    return release && release.publisher === 'AMCLUA'
+    return release && ['AMCLUA', 'The Unalienable'].includes(release.publisher)
       && publicationCategories.has(release.category) && safeUrl(release.url)
       && [release.id, release.title, release.description].every(value => typeof value === 'string' && value.trim());
   }
@@ -87,12 +87,12 @@
   const body = element('div');
   const meta = element('p', '', 'release-meta');
   const labels = [featured.category, featured.designation].filter(Boolean);
-  meta.append(labels.join(' · ') + ' · ', releaseDate(featured));
+  meta.append(labels.join(' · ') + (featured.status === 'published' ? ' · Published ' : ' · '), releaseDate(featured));
   const more = element('a', 'Open publication →', 'editorial-button');
   more.href = featured.url;
   more.setAttribute('aria-label', 'Open ' + featured.title);
   body.append(meta, element('h3', featured.title), element('p', featured.description), more);
-  article.append(body);
+  const allPublications=element('a','All publications','release-card-action');allPublications.href='publications.html';const allWrap=element('p');allWrap.append(allPublications);body.append(allWrap);article.append(body);
   feature.replaceChildren(article);
   if (upcoming.length) {
     feature.prepend(element('p', 'Launch preview · Upcoming documents have no release date yet.', 'release-preview-note'));
@@ -100,7 +100,7 @@
   if (!recent.length) return;
 
   const list = element('ul', '', 'release-recent');
-  for (const release of recent.slice(0, 3)) {
+  for (const release of recent.slice(0, 2)) {
     const item = element('li');
     const date = element('p', '', 'release-card-date');
     if (release.status === 'published') date.append('Published ');

@@ -1,0 +1,1 @@
+(()=>{const select=document.querySelector('#jurisdiction');if(!select)return;select.closest('.u-filter').hidden=false;select.addEventListener('change',()=>{document.querySelectorAll('#meeting-cards [data-jurisdiction]').forEach(card=>{card.hidden=select.value!=='all'&&card.dataset.jurisdiction!==select.value;});});})();

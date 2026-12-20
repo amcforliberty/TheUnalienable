@@ -8,7 +8,7 @@
   const dateLabel = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' });
 
   function readEpisode(entry) {
-    if (!entry || entry.publisher !== 'AMCLUA' || entry.status !== 'published'
+    if (!entry || !['AMCLUA', 'The Unalienable'].includes(entry.publisher) || entry.status !== 'published'
       || !['American Liberty episode', 'Educational episode'].includes(entry.category) || !entry.seriesId) return null;
     if (![entry.id, entry.title, entry.description].every(value => typeof value === 'string' && value.trim())) return null;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(entry.releaseDate) || entry.releaseDate > today) return null;
