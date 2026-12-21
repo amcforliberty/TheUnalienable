@@ -4,7 +4,7 @@ An independent constitutional education, historical research and public oversigh
 
 ## Local preview
 
-Open `index.html` directly, or serve this directory with a static HTTP server. All site routes are relative and support the existing GitHub Pages project prefix `/amc-liberty-union-alliance/`. No build is required.
+Open `index.html` directly, or serve this directory with a static HTTP server. All site routes are relative and support the existing GitHub Pages project prefix `/TheUnalienable/`. No build is required.
 
 ## Navigation and records
 
@@ -23,3 +23,7 @@ The December 16, 2026 Grand Traverse County submission contains six documents to
 All public PDFs retain their original filenames and bytes. Submitted materials are distinguished from delivered remarks, independently prepared research, agency sources and pending initiatives. Author-confirmed delivery does not independently establish clerk attachment or a verbatim transcript. Source-verification limitations are noted on record pages. Historical quotations, educational texts and the approved Declaration of Intent remain preserved.
 
 The Unalienable website was published on December 20, 2026. These materials are for education and do not constitute legal advice.
+
+## Official address and maintenance
+
+[TheUnalienable](https://amcforliberty.github.io/TheUnalienable/) is published from the root of the main branch of [amcforliberty/TheUnalienable](https://github.com/amcforliberty/TheUnalienable). Publish all new work here. Keep page names, anchors and original PDF filenames stable. The account Pages repository exists solely to preserve historical addresses.

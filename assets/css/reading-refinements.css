@@ -23,3 +23,19 @@
 @media print{.publication-search,.signer-search,#signer-results{display:none!important}.u-wrap .adams-quote footer{color:black}.reading-panel:not([open])::details-content{content-visibility:visible}}
 
 .editorial-footer a[href*="WebsterReply"]{color:#f5d798;text-decoration:underline;text-underline-offset:3px}
+
+/* Personal closing of the Declaration of Intent */
+#intent .sign-off { break-after: avoid; }
+#intent .personal-motto {
+  margin: .5rem 0 0;
+  color: #102b44;
+  font: italic 1.125rem/1.38 Georgia, "Times New Roman", serif;
+  break-inside: avoid;
+}
+#intent .personal-motto span { display: block; text-wrap: balance; }
+#intent .personal-motto [lang="en"] {
+  margin-top: .125rem;
+  font-size: .9375rem;
+  font-style: normal;
+  color: #655034;
+}
