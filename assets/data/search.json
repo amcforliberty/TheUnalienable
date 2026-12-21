@@ -141,7 +141,16 @@
     "websiteDate": null,
     "status": "Proposed",
     "topic": "Flock & public oversight",
-    "summary": "Ask how automated flags reach a human reviewer and how the department documents the outcome. An alert is a reason to check a search, not proof of misuse."
+    "summary": "Ask how automated flags reach a human reviewer and how the department documents the outcome. An alert is a reason to check a search, not proof of misuse.",
+    "statusHistory": [
+      {
+        "id": "assisted-audits",
+        "status": "Proposed",
+        "date": "2026-12-16"
+      }
+    ],
+    "currentStatus": "Proposed",
+    "currentStatusDate": "2026-12-16"
   },
   {
     "terms": "     Submitted memorandum discussing Policy 418.4 and 418.5.  Document edition   ",
@@ -153,7 +162,16 @@
     "websiteDate": null,
     "status": "Proposed",
     "topic": "Flock & public oversight",
-    "summary": "Explain how a questionable search is investigated, recorded and referred for corrective action. Protect the rights of people whose conduct is reviewed."
+    "summary": "Explain how a questionable search is investigated, recorded and referred for corrective action. Protect the rights of people whose conduct is reviewed.",
+    "statusHistory": [
+      {
+        "id": "discipline",
+        "status": "Proposed",
+        "date": "2026-12-16"
+      }
+    ],
+    "currentStatus": "Proposed",
+    "currentStatusDate": "2026-12-16"
   },
   {
     "terms": "     Submitted memorandum concerning Policy 418.4.  Document edition   ",
@@ -165,7 +183,16 @@
     "websiteDate": null,
     "status": "Proposed",
     "topic": "Flock & public oversight",
-    "summary": "Identify who can request a search, who approves it and how use by another agency is logged."
+    "summary": "Identify who can request a search, who approves it and how use by another agency is logged.",
+    "statusHistory": [
+      {
+        "id": "sharing",
+        "status": "Proposed",
+        "date": "2026-12-16"
+      }
+    ],
+    "currentStatus": "Proposed",
+    "currentStatusDate": "2026-12-16"
   },
   {
     "terms": "     The meeting describes serious-crime and case-number conditions around 1:26:23. Public comment returns to documentation at 3:28:28. Neither establishes the binding policy text.  Recording captions   ",
@@ -175,9 +202,18 @@
     "url": "recommendations.html#item-serious-offenses",
     "activityDate": "2026-12-16",
     "websiteDate": null,
-    "status": "Proposed",
+    "status": "Public discussion",
     "topic": "Flock & public oversight",
-    "summary": "Document the serious-crime threshold described for outside agencies. State who approves access and how the requesting agency justifies and records subsequent use."
+    "summary": "Document the serious-crime threshold described for outside agencies. State who approves access and how the requesting agency justifies and records subsequent use.",
+    "statusHistory": [
+      {
+        "id": "serious-offenses",
+        "status": "Public discussion",
+        "date": "2026-12-16"
+      }
+    ],
+    "currentStatus": "Public discussion",
+    "currentStatusDate": "2026-12-16"
   },
   {
     "terms": "     Submitted vendor memorandum referring to Policy 418.5.  Document edition   ",
@@ -189,7 +225,16 @@
     "websiteDate": null,
     "status": "Proposed",
     "topic": "Flock & public oversight",
-    "summary": "Limit maintenance access to a defined purpose and duration. Preserve a record of permissions and any access to data."
+    "summary": "Limit maintenance access to a defined purpose and duration. Preserve a record of permissions and any access to data.",
+    "statusHistory": [
+      {
+        "id": "technical-access",
+        "status": "Proposed",
+        "date": "2026-12-16"
+      }
+    ],
+    "currentStatus": "Proposed",
+    "currentStatusDate": "2026-12-16"
   },
   {
     "terms": "     Submitted memorandum raising technical questions.  Document edition   ",
@@ -201,7 +246,16 @@
     "websiteDate": null,
     "status": "Proposed",
     "topic": "Flock & public oversight",
-    "summary": "Verify storage locations, encryption responsibilities and who can grant access. A hosting label alone cannot demonstrate compliance."
+    "summary": "Verify storage locations, encryption responsibilities and who can grant access. A hosting label alone cannot demonstrate compliance.",
+    "statusHistory": [
+      {
+        "id": "cloud-controls",
+        "status": "Proposed",
+        "date": "2026-12-16"
+      }
+    ],
+    "currentStatus": "Proposed",
+    "currentStatusDate": "2026-12-16"
   },
   {
     "terms": "     The recording addresses the same issue. It does not establish who prompted the change.  Recording captions   ",
@@ -213,7 +267,8 @@
     "websiteDate": null,
     "status": "Acknowledged",
     "topic": "Flock & public oversight",
-    "summary": "Sheriff Michael Shea described moving to quarterly audits and writing the change into policy. This is evidence of a stated plan. It does not show that a revised rule took effect or an audit was completed."
+    "summary": "Sheriff Michael Shea described moving to quarterly audits and writing the change into policy. This is evidence of a stated plan. It does not show that a revised rule took effect or an audit was completed.",
+    "recommendationId": "physical-audits"
   },
   {
     "terms": "     The statement concerns complaint numbers. No response to the withheld case-number memorandum is implied.  Recording captions   ",
@@ -225,7 +280,8 @@
     "websiteDate": null,
     "status": "Acknowledged",
     "topic": "Flock & public oversight",
-    "summary": "The Sheriff described a complaint number as an existing practice and said it would be written into policy. This does not establish a new rule or demonstrate compliance with every search."
+    "summary": "The Sheriff described a complaint number as an existing practice and said it would be written into policy. This does not establish a new rule or demonstrate compliance with every search.",
+    "recommendationId": "search-numbers"
   },
   {
     "terms": "     See the caption-located discussion around 1:28:28 and the subsequent motion.  Recording captions   ",
@@ -237,7 +293,8 @@
     "websiteDate": null,
     "status": "Under consideration",
     "topic": "Flock & public oversight",
-    "summary": "Commissioners discussed obtaining information about leases and data handling. The record supports further inquiry, without establishing approval of a budget restriction."
+    "summary": "Commissioners discussed obtaining information about leases and data handling. The record supports further inquiry, without establishing approval of a budget restriction.",
+    "recommendationId": "county-support"
   },
   {
     "terms": "     The author understood officials to be open to quarterly audits. That was a personal impression. The message does not establish a Board filing or a change in policy.  Dated messages   ",
@@ -271,9 +328,23 @@
     "url": "recommendations.html#item-physical-audits",
     "activityDate": "2026-12-07",
     "websiteDate": null,
-    "status": "Acknowledged",
+    "status": "Proposed",
     "topic": "Flock & public oversight",
-    "summary": "Increase manual reviews of search activity from twice a year to four times a year. A review should test justification and follow-up, as well as frequency."
+    "summary": "Increase manual reviews of search activity from twice a year to four times a year. A review should test justification and follow-up, as well as frequency.",
+    "statusHistory": [
+      {
+        "id": "physical-audits",
+        "status": "Proposed",
+        "date": "2026-12-07"
+      },
+      {
+        "id": "quarterly-plan",
+        "status": "Acknowledged",
+        "date": "2026-12-16"
+      }
+    ],
+    "currentStatus": "Acknowledged",
+    "currentStatusDate": "2026-12-16"
   },
   {
     "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
@@ -355,9 +426,23 @@
     "url": "recommendations.html#item-search-numbers",
     "activityDate": "2026-12",
     "websiteDate": null,
-    "status": "Acknowledged",
+    "status": "Independent research",
     "topic": "Flock & public oversight",
-    "summary": "Connect searches to a documented investigative purpose. A complaint number can aid review, but does not itself explain the reason for a search."
+    "summary": "Connect searches to a documented investigative purpose. A complaint number can aid review, but does not itself explain the reason for a search.",
+    "statusHistory": [
+      {
+        "id": "search-numbers",
+        "status": "Independent research",
+        "date": "2026-12"
+      },
+      {
+        "id": "number-plan",
+        "status": "Acknowledged",
+        "date": "2026-12-16"
+      }
+    ],
+    "currentStatus": "Acknowledged",
+    "currentStatusDate": "2026-12-16"
   },
   {
     "terms": "     The question sheet and separate withheld memo address records access. The memo refers to Policy 418.4 and 418.5.  Document edition   ",
@@ -367,9 +452,18 @@
     "url": "recommendations.html#item-record-preservation",
     "activityDate": "2026-12",
     "websiteDate": null,
-    "status": "Proposed",
+    "status": "Independent research",
     "topic": "Flock & public oversight",
-    "summary": "Identify the custodian of existing logs and the process for preserving responsive records. Distinguish access to a record from permission to disclose its contents."
+    "summary": "Identify the custodian of existing logs and the process for preserving responsive records. Distinguish access to a record from permission to disclose its contents.",
+    "statusHistory": [
+      {
+        "id": "record-preservation",
+        "status": "Independent research",
+        "date": "2026-12"
+      }
+    ],
+    "currentStatus": "Independent research",
+    "currentStatusDate": "2026-12"
   },
   {
     "terms": "     Independent alternatives paper. The city’s video program is a separate example for comparison.  Document edition   ",
@@ -379,9 +473,18 @@
     "url": "recommendations.html#item-other-methods",
     "activityDate": "2026-12",
     "websiteDate": null,
-    "status": "Proposed",
+    "status": "Independent research",
     "topic": "Flock & public oversight",
-    "summary": "Compare less intrusive investigative tools against the operational benefit of quickly identifying a vehicle. Examine cost, false matches, coverage and retention."
+    "summary": "Compare less intrusive investigative tools against the operational benefit of quickly identifying a vehicle. Examine cost, false matches, coverage and retention.",
+    "statusHistory": [
+      {
+        "id": "other-methods",
+        "status": "Independent research",
+        "date": "2026-12"
+      }
+    ],
+    "currentStatus": "Independent research",
+    "currentStatusDate": "2026-12"
   },
   {
     "terms": "     County plate readers and city video surveillance are governed by different policies.  Dated messages   ",
@@ -475,9 +578,18 @@
     "url": "recommendations.html#item-amendments",
     "activityDate": "2026-11",
     "websiteDate": null,
-    "status": "Proposed",
+    "status": "Independent research",
     "topic": "Flock & public oversight",
-    "summary": "Compare each proposed change with the dated policy and ask the agency to identify any new language and its effective date."
+    "summary": "Compare each proposed change with the dated policy and ask the agency to identify any new language and its effective date.",
+    "statusHistory": [
+      {
+        "id": "amendments",
+        "status": "Independent research",
+        "date": "2026-11"
+      }
+    ],
+    "currentStatus": "Independent research",
+    "currentStatusDate": "2026-11"
   },
   {
     "terms": "     Independent Hull Park analysis of TCPD Policy 339.3.1 and 339.6, distinct from county plate readers.  Document edition   ",
@@ -487,9 +599,18 @@
     "url": "recommendations.html#item-park-review",
     "activityDate": "2026-11",
     "websiteDate": null,
-    "status": "Proposed",
+    "status": "Independent research",
     "topic": "Flock & public oversight",
-    "summary": "Examine how public cameras are positioned and how their use is documented and reviewed."
+    "summary": "Examine how public cameras are positioned and how their use is documented and reviewed.",
+    "statusHistory": [
+      {
+        "id": "park-review",
+        "status": "Independent research",
+        "date": "2026-11"
+      }
+    ],
+    "currentStatus": "Independent research",
+    "currentStatusDate": "2026-11"
   },
   {
     "terms": "Augustus Chell  East Bay Charter Township Board of Trustees    East Bay Charter Township     October 12, 2026",
@@ -763,9 +884,23 @@
     "url": "recommendations.html#item-county-support",
     "activityDate": "2026-09-16",
     "websiteDate": null,
-    "status": "Under consideration",
+    "status": "Proposed",
     "topic": "Flock & public oversight",
-    "summary": "Identify county resources used to support township systems. Trace dispatch time, terminal access, property and costs to the relevant authorizations."
+    "summary": "Identify county resources used to support township systems. Trace dispatch time, terminal access, property and costs to the relevant authorizations.",
+    "statusHistory": [
+      {
+        "id": "county-support",
+        "status": "Proposed",
+        "date": "2026-09-16"
+      },
+      {
+        "id": "board-inquiry",
+        "status": "Under consideration",
+        "date": "2026-12-16"
+      }
+    ],
+    "currentStatus": "Under consideration",
+    "currentStatusDate": "2026-12-16"
   },
   {
     "terms": "Augustus Chell      Education    ",

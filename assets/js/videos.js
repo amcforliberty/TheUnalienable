@@ -24,9 +24,14 @@
     if (feed?.channelId === config.id && Array.isArray(feed.videos)) {
       for (const v of feed.videos) {
         if (!v || v.channelId !== config.id || !/^[A-Za-z0-9_-]{11}$/.test(v.id)
-          || typeof v.title !== 'string' || !Number.isFinite(Date.parse(v.publishedAt))
+          || typeof v.title !== 'string' || !v.title.trim() || typeof v.publishedAt !== 'string'
+          || !/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d+)?(?:Z|[+-]\d\d:\d\d)$/.test(v.publishedAt)
+          || !Number.isFinite(Date.parse(v.publishedAt))
           || Date.parse(v.publishedAt) > Date.now() || (v.privacyStatus && v.privacyStatus !== 'public')
-          || v.deleted || v.liveBroadcastContent === 'upcoming') continue;
+          || v.deleted || (v.liveBroadcastContent && v.liveBroadcastContent !== 'none')
+          || (v.uploadStatus && v.uploadStatus !== 'processed')
+          || (v.seriesIds != null && !Array.isArray(v.seriesIds))
+          || (v.description != null && typeof v.description !== 'string')) continue;
         unique.set(v.id, v);
       }
     }
@@ -38,14 +43,16 @@
       const mode = mount.dataset.videoFeed;
       const shown = mode === 'latest' ? list.slice(0,1) : mode === 'series' ? list.filter(v => v.seriesIds?.includes(mount.dataset.videoSeries)) : list;
       mount.replaceChildren();
-      if (!shown.length) {
-        const p = node('p');
-        if (mode === 'latest') p.append(link(new URL('videos.html',root),'Videos & educational series'),document.createTextNode(' · '));
-        else p.append(document.createTextNode(unavailable ? 'Visit YouTube to check current uploads. ' : 'Public educational videos will appear here as they are released. '));
-        p.append(link(channel+'/videos',mode === 'latest'?'Official channel':'Visit the official channel'));
-        mount.append(p);
-        continue;
+      const hasVideos = shown.length > 0;
+      mount.hidden = !hasVideos;
+      if (mode === 'latest') {
+        const h = document.getElementById('latest-video-heading');
+        if (h) h.textContent = hasVideos ? 'Latest Video' : 'Videos & Educational Series';
+      } else if (mode === 'all') {
+        const section = mount.closest('section');
+        if (section) section.hidden = !hasVideos;
       }
+      if (!hasVideos) continue;
       let section=mount;
       shown.forEach((v,index) => {
         if(mode === 'all' && index===1) mount.append(node('h2','Recent uploads'));
@@ -71,7 +78,6 @@
         if(companion) article.append(link(new URL(companion,root),'Companion reading'));
         section.append(article);
       });
-      if(mode==='latest') mount.append(link(new URL('videos.html',root),'All videos & series'));
     }
   }
   async function json(url) {
