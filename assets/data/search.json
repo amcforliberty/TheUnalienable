@@ -1,302 +1,974 @@
 [
   {
-    "id": "antrim-county-antrim-county-anti-flock-brief-augustus-chell-9-17-26-pdf",
-    "title": "Antrim County: Initial Written Brief",
-    "type": "document",
-    "url": "Antrim-County/2026-09-17/index.html"
+    "terms": "   Aly Kleidon Traverse City Record-Eagle The report describes a plan. It establishes neither a binding deadline nor a completed follow-up or a policy change.  Independent reporting   ",
+    "title": "Flock cameras spur scrutiny",
+    "type": "event",
+    "id": "eagle-scrutiny",
+    "url": "timeline.html#item-eagle-scrutiny",
+    "activityDate": "2026-12-19",
+    "websiteDate": null,
+    "status": "Reporting",
+    "topic": "Flock & public oversight",
+    "summary": "Aly Kleidon reported that Sheriff Michael Shea and Detective/Capt. Chris Clark planned to return to commissioners by the end of January 2027 with additional information."
   },
   {
-    "id": "antrim-county-handout-antrim-county-anti-flock-augustus-chell-10-1-26-pdf",
-    "title": "Antrim County: Commissioner Handout",
-    "type": "document",
-    "url": "Antrim-County/2026-10-01/index.html"
-  },
-  {
-    "id": "antrim-county-antrim-county-anti-flock-brief-augustus-chell-10-1-26-pdf",
-    "title": "Antrim County: Legislative & Budgetary Brief",
-    "type": "document",
-    "url": "Antrim-County/2026-10-01/index.html"
-  },
-  {
-    "id": "antrim-county-antrim-county-speech-anti-flock-pdf",
-    "title": "Antrim County: Prepared Text of Delivered Public Remarks",
-    "type": "document",
-    "url": "Antrim-County/2026-10-01/index.html"
-  },
-  {
-    "id": "grand-traverse-county-east-bay-township-east-bay-township-anti-flock-brief-augustus-chell-pdf",
-    "title": "East Bay Charter Township: Cover Letter & Legislative Proposal",
-    "type": "document",
-    "url": "Grand-Traverse-County/East-Bay-Township/2026-10-12/index.html"
-  },
-  {
-    "id": "grand-traverse-county-east-bay-township-east-bay-charter-township-speech-augustus-chell-pdf",
-    "title": "East Bay Charter Township: Prepared Text of Delivered Public Remarks",
-    "type": "document",
-    "url": "Grand-Traverse-County/East-Bay-Township/2026-10-12/index.html"
-  },
-  {
-    "id": "grand-traverse-county-augustus-chell-anti-flock-brief-augustus-chell-9-16-26-pdf",
-    "title": "Grand Traverse County: Initial Written Brief",
-    "type": "document",
-    "url": "Grand-Traverse-County/2026-09-16/index.html"
-  },
-  {
-    "id": "grand-traverse-county-handout-grand-traverse-county-anti-flock-augustus-chell-10-7-26-pdf",
-    "title": "Grand Traverse County: Commissioner Handout",
-    "type": "document",
-    "url": "Grand-Traverse-County/2026-10-07/index.html"
-  },
-  {
-    "id": "grand-traverse-county-grand-traverse-county-anti-flock-brief-augustus-chell-10-7-26-pdf",
-    "title": "Grand Traverse County: Legislative & Budgetary Brief",
-    "type": "document",
-    "url": "Grand-Traverse-County/2026-10-07/index.html"
-  },
-  {
-    "id": "grand-traverse-county-grand-traverse-county-speech-anti-flock-augustus-chell-10-7-26-pdf",
-    "title": "Grand Traverse County: Prepared Text of Delivered Public Remarks",
-    "type": "document",
-    "url": "Grand-Traverse-County/2026-10-07/index.html"
-  },
-  {
-    "id": "grand-traverse-county-revised-grand-traverse-county-anti-flock-brief-for-meeting-augustus-chell-pdf",
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County Document edition  Revised edition  November 2026",
     "title": "Legislative & Budgetary Brief — Revised Meeting Edition",
     "type": "document",
-    "url": "Research/records/revised-meeting-edition.html"
+    "id": "grand-traverse-county-revised-grand-traverse-county-anti-flock-brief-for-meeting-augustus-chell-pdf",
+    "url": "Research/records/revised-meeting-edition.html",
+    "activityDate": "2026-12-16",
+    "websiteDate": "2026-11-14",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "The 17-page revised brief examines county spending and infrastructure. It was submitted to the Board on December 16, separately from its November website release."
   },
   {
-    "id": "misuse-accountability",
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
     "title": "Misuse, Disciplinary Procedures & Accountability",
     "type": "document",
-    "url": "Research/records/misuse-accountability.html"
+    "id": "misuse-accountability",
+    "url": "Research/records/misuse-accountability.html",
+    "activityDate": "2026-12-16",
+    "websiteDate": "2026-12-20",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Investigation, documentation and consequences of misuse."
   },
   {
-    "id": "audit-assistance",
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
     "title": "Audit Assistance",
     "type": "document",
-    "url": "Research/records/audit-assistance.html"
+    "id": "audit-assistance",
+    "url": "Research/records/audit-assistance.html",
+    "activityDate": "2026-12-16",
+    "websiteDate": "2026-12-20",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Capabilities, limitations and departmental review. This submitted memo is distinct from the independent audit-frequency analysis."
   },
   {
-    "id": "outside-agency-access",
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
     "title": "Outside-Agency Access & Data Sharing",
     "type": "document",
-    "url": "Research/records/outside-agency-access.html"
+    "id": "outside-agency-access",
+    "url": "Research/records/outside-agency-access.html",
+    "activityDate": "2026-12-16",
+    "websiteDate": "2026-12-20",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Authorization, interagency access and data-sharing records."
   },
   {
-    "id": "vendor-access",
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
     "title": "Vendor Maintenance & Technical Support Access",
     "type": "document",
-    "url": "Research/records/vendor-access.html"
+    "id": "vendor-access",
+    "url": "Research/records/vendor-access.html",
+    "activityDate": "2026-12-16",
+    "websiteDate": "2026-12-20",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Vendor permissions, maintenance access and oversight."
   },
   {
-    "id": "govcloud-security",
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
     "title": "AWS GovCloud & Data Security",
     "type": "document",
-    "url": "Research/records/govcloud-security.html"
+    "id": "govcloud-security",
+    "url": "Research/records/govcloud-security.html",
+    "activityDate": "2026-12-16",
+    "websiteDate": "2026-12-20",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Questions concerning storage, encryption and verification. Technical assertions remain those of the original author."
   },
   {
-    "id": "flock-alternatives",
-    "title": "Alternatives to Flock",
-    "type": "document",
-    "url": "Research/records/flock-alternatives.html"
-  },
-  {
-    "id": "foia-questions",
-    "title": "Data Access & FOIA Questions",
-    "type": "document",
-    "url": "Research/records/foia-questions.html"
-  },
-  {
-    "id": "grand-traverse-county-grand-traverse-county-sheriff-s-office-policy-418-review-recommended-amendments-pdf",
-    "title": "Policy 418: Independent Review & Recommended Amendments",
-    "type": "document",
-    "url": "Grand-Traverse-County/policy-418/review.html"
-  },
-  {
-    "id": "audit-frequency",
-    "title": "Audit Frequency & Oversight",
-    "type": "document",
-    "url": "Research/records/audit-frequency.html"
-  },
-  {
-    "id": "case-numbers",
-    "title": "Case Numbers & Search Authorization",
-    "type": "document",
-    "url": "Research/records/case-numbers.html"
-  },
-  {
-    "id": "policy-418-recommendations",
-    "title": "Policy 418: Short Recommendations",
-    "type": "document",
-    "url": "Research/records/policy-418-recommendations.html"
-  },
-  {
-    "id": "records-access",
-    "title": "Records Access & FOIA",
-    "type": "document",
-    "url": "Research/records/records-access.html"
-  },
-  {
-    "id": "hull-park",
-    "title": "Hull Park Camera Deployment",
-    "type": "document",
-    "url": "Research/records/hull-park.html"
-  },
-  {
-    "id": "vault-declaration-of-independence-amc-pdf",
-    "title": "The Declaration of Independence: Text, Signers & Historical Quotations",
-    "type": "document",
-    "url": "Vault/index.html#declaration-pdf"
-  },
-  {
-    "id": "meeting-antrim-county-2026-09-17",
-    "title": "September 17, 2026 · Antrim County",
-    "type": "meeting",
-    "url": "Antrim-County/2026-09-17/index.html"
-  },
-  {
-    "id": "meeting-antrim-county-2026-10-01",
-    "title": "October 1, 2026 · Antrim County",
-    "type": "meeting",
-    "url": "Antrim-County/2026-10-01/index.html"
-  },
-  {
-    "id": "meeting-grand-traverse-county-2026-09-16",
-    "title": "September 16, 2026 · Grand Traverse County",
-    "type": "meeting",
-    "url": "Grand-Traverse-County/2026-09-16/index.html"
-  },
-  {
-    "id": "meeting-grand-traverse-county-2026-10-07",
-    "title": "October 7, 2026 · Grand Traverse County",
-    "type": "meeting",
-    "url": "Grand-Traverse-County/2026-10-07/index.html"
-  },
-  {
-    "id": "meeting-grand-traverse-county-2026-12-16",
+    "terms": "  Grand Traverse County Board of Commissioners   See the meeting record for the recording, documents and limits of the available evidence. Grand Traverse County Meeting record Grand Traverse County • Audits and data access  56:23 | Complaint numbers\n56:50 | Audit frequency\n1:26:23 | Outside requests and serious crimes\n3:27:55 | Audit Assistance\n3:28:28 | Sharing with other agencies\n3:29:00 | Vendor access\n3:29:27 | GovCloud and encryption\n3:29:41 | Misuse and discipline\n3:30:01 | Intended submission",
     "title": "Grand Traverse County Board of Commissioners · December 16, 2026",
     "type": "meeting",
-    "url": "Grand-Traverse-County/2026-12-16/index.html"
+    "id": "meeting-grand-traverse-county-2026-12-16",
+    "url": "Grand-Traverse-County/2026-12-16/index.html",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Public meeting",
+    "topic": "Flock & public oversight",
+    "summary": "The Sheriff discussed audit frequency and complaint numbers. Commissioners sought more information. Public comment addressed oversight, outside access and vendor support. The author confirms delivering six documents totaling 27 pages."
   },
   {
-    "id": "meeting-grand-traverse-county-2026-10-12",
-    "title": "October 12, 2026 · East Bay Charter Township",
-    "type": "meeting",
-    "url": "Grand-Traverse-County/East-Bay-Township/2026-10-12/index.html"
-  },
-  {
-    "id": "policy-418",
-    "title": "Sheriff’s Office Policy 418",
-    "type": "source",
-    "url": "Grand-Traverse-County/policy-418/source.html"
-  },
-  {
-    "id": "policy-339",
-    "title": "TCPD Policy 339",
-    "type": "source",
-    "url": "Traverse-City/policy-339.html"
-  },
-  {
-    "id": "quote-john-adams",
-    "title": "John Adams · Letter to Abigail Adams · April 26, 1777",
-    "type": "quotation",
-    "url": "Vault/quotation-review.html#quote-john-adams"
-  },
-  {
-    "id": "quote-richard-henry-lee",
-    "title": "Richard Henry Lee · Lee Resolution · Introduced June 7, 1776; independence clause adopted July 2",
-    "type": "quotation",
-    "url": "Vault/quotation-review.html#quote-richard-henry-lee"
-  },
-  {
-    "id": "quote-thomas-jefferson",
-    "title": "Thomas Jefferson · A Summary View of the Rights of British America · July 1774",
-    "type": "quotation",
-    "url": "Vault/quotation-review.html#quote-thomas-jefferson"
-  },
-  {
-    "id": "quote-samuel-adams",
-    "title": "Samuel Adams · Candidus · Boston Gazette · October 14, 1771",
-    "type": "quotation",
-    "url": "Vault/quotation-review.html#quote-samuel-adams"
-  },
-  {
-    "id": "quote-john-witherspoon",
-    "title": "John Witherspoon · The Dominion of Providence Over the Passions of Men · May 17, 1776",
-    "type": "quotation",
-    "url": "Vault/quotation-review.html#quote-john-witherspoon"
-  },
-  {
-    "id": "quote-benjamin-rush",
-    "title": "Benjamin Rush · Address to the People of the United States · January 1787",
-    "type": "quotation",
-    "url": "Vault/quotation-review.html#quote-benjamin-rush"
-  },
-  {
-    "id": "quote-benjamin-franklin",
-    "title": "Pennsylvania Assembly · Reply to the Governor · November 11, 1755 · Preserved in the Franklin Papers",
-    "type": "quotation",
-    "url": "Vault/quotation-review.html#quote-benjamin-franklin"
-  },
-  {
-    "id": "quote-james-wilson",
-    "title": "James Wilson · Pennsylvania ratifying convention · November 24, 1787",
-    "type": "quotation",
-    "url": "Vault/quotation-review.html#quote-james-wilson"
-  },
-  {
-    "id": "american-liberty",
-    "title": "American Liberty",
-    "type": "series",
-    "url": "Vault/american-liberty.html"
-  },
-  {
-    "id": "american-liberty-episode-one",
-    "title": "American Liberty · Episode One",
-    "type": "episode",
-    "url": "Vault/american-liberty-episode-one.html"
-  },
-  {
-    "id": "news-antrim",
-    "title": "Crowd packs Antrim County commissioners meeting as Flock camera debate intensifies",
-    "type": "news",
-    "url": "Antrim-County/index.html#upnorthlive"
-  },
-  {
-    "id": "news-december",
+    "terms": "   Kaitlyn Devitt UpNorthLive   Independent reporting   ",
     "title": "Residents, commissioners raise concerns about Flock camera data at Grand Traverse meeting",
     "type": "news",
-    "url": "Grand-Traverse-County/2026-12-16/index.html#press-coverage"
+    "id": "news-december",
+    "url": "Grand-Traverse-County/2026-12-16/index.html#press-coverage",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Reporting",
+    "topic": "Flock & public oversight",
+    "summary": "Reporting covered residents’ concerns and the Sheriff’s account of the investigative value of camera data."
   },
   {
-    "id": "news-hull",
+    "terms": "     The author confirms delivery. Inclusion in the clerk’s record has not been independently established.  Delivery confirmed by author   ",
+    "title": "Six documents delivered to the Board",
+    "type": "event",
+    "id": "december-packet",
+    "url": "timeline.html#item-december-packet",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Submission",
+    "topic": "Flock & public oversight",
+    "summary": "The 17-page revised brief and five two-page memoranda total 27 pages. The full November review and four withheld memoranda stayed outside this packet."
+  },
+  {
+    "terms": "     Approximate marker at 1:31:22. Consult approved minutes for the precise decision. A request for information does not establish a policy change.  Recording captions   ",
+    "title": "Commissioners seek further information",
+    "type": "event",
+    "id": "board-request",
+    "url": "timeline.html#item-board-request",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Government response",
+    "topic": "Flock & public oversight",
+    "summary": "Discussion covered the policies, township lease expirations, the updated county policy and what happens to data after the retention period. The captions indicate a motion and voice vote requesting information by the end of January."
+  },
+  {
+    "terms": "     Submitted memorandum and public comment, approximately 3:27:55. The separate audit-frequency memo was withheld.  Document edition   ",
+    "title": "Audit Assistance",
+    "type": "recommendation",
+    "id": "assisted-audits",
+    "url": "recommendations.html#item-assisted-audits",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Proposed",
+    "topic": "Flock & public oversight",
+    "summary": "Ask how automated flags reach a human reviewer and how the department documents the outcome. An alert is a reason to check a search, not proof of misuse."
+  },
+  {
+    "terms": "     Submitted memorandum discussing Policy 418.4 and 418.5.  Document edition   ",
+    "title": "Misuse and accountability",
+    "type": "recommendation",
+    "id": "discipline",
+    "url": "recommendations.html#item-discipline",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Proposed",
+    "topic": "Flock & public oversight",
+    "summary": "Explain how a questionable search is investigated, recorded and referred for corrective action. Protect the rights of people whose conduct is reviewed."
+  },
+  {
+    "terms": "     Submitted memorandum concerning Policy 418.4.  Document edition   ",
+    "title": "Outside agencies and data sharing",
+    "type": "recommendation",
+    "id": "sharing",
+    "url": "recommendations.html#item-sharing",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Proposed",
+    "topic": "Flock & public oversight",
+    "summary": "Identify who can request a search, who approves it and how use by another agency is logged."
+  },
+  {
+    "terms": "     The meeting describes serious-crime and case-number conditions around 1:26:23. Public comment returns to documentation at 3:28:28. Neither establishes the binding policy text.  Recording captions   ",
+    "title": "Serious-crime access limits",
+    "type": "recommendation",
+    "id": "serious-offenses",
+    "url": "recommendations.html#item-serious-offenses",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Proposed",
+    "topic": "Flock & public oversight",
+    "summary": "Document the serious-crime threshold described for outside agencies. State who approves access and how the requesting agency justifies and records subsequent use."
+  },
+  {
+    "terms": "     Submitted vendor memorandum referring to Policy 418.5.  Document edition   ",
+    "title": "Vendor support and access",
+    "type": "recommendation",
+    "id": "technical-access",
+    "url": "recommendations.html#item-technical-access",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Proposed",
+    "topic": "Flock & public oversight",
+    "summary": "Limit maintenance access to a defined purpose and duration. Preserve a record of permissions and any access to data."
+  },
+  {
+    "terms": "     Submitted memorandum raising technical questions.  Document edition   ",
+    "title": "AWS GovCloud and data security",
+    "type": "recommendation",
+    "id": "cloud-controls",
+    "url": "recommendations.html#item-cloud-controls",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Proposed",
+    "topic": "Flock & public oversight",
+    "summary": "Verify storage locations, encryption responsibilities and who can grant access. A hosting label alone cannot demonstrate compliance."
+  },
+  {
+    "terms": "     The recording addresses the same issue. It does not establish who prompted the change.  Recording captions   ",
+    "title": "Quarterly reviews discussed",
+    "type": "response",
+    "id": "quarterly-plan",
+    "url": "recommendations.html#item-quarterly-plan",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Acknowledged",
+    "topic": "Flock & public oversight",
+    "summary": "Sheriff Michael Shea described moving to quarterly audits and writing the change into policy. This is evidence of a stated plan. It does not show that a revised rule took effect or an audit was completed."
+  },
+  {
+    "terms": "     The statement concerns complaint numbers. No response to the withheld case-number memorandum is implied.  Recording captions   ",
+    "title": "Complaint numbers discussed",
+    "type": "response",
+    "id": "number-plan",
+    "url": "recommendations.html#item-number-plan",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Acknowledged",
+    "topic": "Flock & public oversight",
+    "summary": "The Sheriff described a complaint number as an existing practice and said it would be written into policy. This does not establish a new rule or demonstrate compliance with every search."
+  },
+  {
+    "terms": "     See the caption-located discussion around 1:28:28 and the subsequent motion.  Recording captions   ",
+    "title": "County information request",
+    "type": "response",
+    "id": "board-inquiry",
+    "url": "recommendations.html#item-board-inquiry",
+    "activityDate": "2026-12-16",
+    "websiteDate": null,
+    "status": "Under consideration",
+    "topic": "Flock & public oversight",
+    "summary": "Commissioners discussed obtaining information about leases and data handling. The record supports further inquiry, without establishing approval of a budget restriction."
+  },
+  {
+    "terms": "     The author understood officials to be open to quarterly audits. That was a personal impression. The message does not establish a Board filing or a change in policy.  Dated messages   ",
+    "title": "How would the safeguards work in practice?",
+    "type": "event",
+    "id": "december-follow-up",
+    "url": "timeline.html#item-december-follow-up",
+    "activityDate": "2026-12-09",
+    "websiteDate": null,
+    "status": "Correspondence",
+    "topic": "Flock & public oversight",
+    "summary": "The follow-up recognized the safeguards described at the December 7 meeting. It asked what vendor staff could see during maintenance and who would run a search for an outside agency. It also identified case-number verification, automated audit flags and cloud security for further study."
+  },
+  {
+    "terms": "     The December 16 recording refers back to the meeting. The standalone Audit Frequency & Oversight memo was withheld from the Board packet.  Firsthand account   ",
+    "title": "Quarterly physical audits proposed verbally",
+    "type": "event",
+    "id": "quarterly-conversation",
+    "url": "timeline.html#item-quarterly-conversation",
+    "activityDate": "2026-12-07",
+    "websiteDate": null,
+    "status": "Verbal proposal",
+    "topic": "Flock & public oversight",
+    "summary": "At a meeting with the Grand Traverse County Sheriff’s Office and other participants, Augustus Chell proposed increasing physical audits from semiannual to quarterly."
+  },
+  {
+    "terms": "     Verbal recommendation at the Sheriff’s Office meeting, according to the participant. The separate memo discusses Policy 418.5.  Firsthand account   ",
+    "title": "Quarterly physical audits",
+    "type": "recommendation",
+    "id": "physical-audits",
+    "url": "recommendations.html#item-physical-audits",
+    "activityDate": "2026-12-07",
+    "websiteDate": null,
+    "status": "Acknowledged",
+    "topic": "Flock & public oversight",
+    "summary": "Increase manual reviews of search activity from twice a year to four times a year. A review should test justification and follow-up, as well as frequency."
+  },
+  {
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
+    "title": "Alternatives to Flock",
+    "type": "document",
+    "id": "flock-alternatives",
+    "url": "Research/records/flock-alternatives.html",
+    "activityDate": "2026-12",
+    "websiteDate": "2026-12-20",
+    "status": "Independent research",
+    "topic": "Flock & public oversight",
+    "summary": "Independent consideration of alternative approaches to public safety and vehicle surveillance. Board receipt or adoption is not established."
+  },
+  {
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
+    "title": "Data Access & FOIA Questions",
+    "type": "document",
+    "id": "foia-questions",
+    "url": "Research/records/foia-questions.html",
+    "activityDate": "2026-12",
+    "websiteDate": "2026-12-20",
+    "status": "Independent research · Question sheet",
+    "topic": "Flock & public oversight",
+    "summary": "One-page question sheet on detections, searches and data sharing."
+  },
+  {
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
+    "title": "Audit Frequency & Oversight",
+    "type": "document",
+    "id": "audit-frequency",
+    "url": "Research/records/audit-frequency.html",
+    "activityDate": "2026-12",
+    "websiteDate": "2026-12-20",
+    "status": "Independent research",
+    "topic": "Flock & public oversight",
+    "summary": "Independent analysis of audit intervals and oversight. Not the Audit Assistance memorandum submitted to the Board."
+  },
+  {
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
+    "title": "Case Numbers & Search Authorization",
+    "type": "document",
+    "id": "case-numbers",
+    "url": "Research/records/case-numbers.html",
+    "activityDate": "2026-12",
+    "websiteDate": "2026-12-20",
+    "status": "Independent research",
+    "topic": "Flock & public oversight",
+    "summary": "Questions about authorization and verification, rather than a statement of established current agency requirements."
+  },
+  {
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
+    "title": "Policy 418: Short Recommendations",
+    "type": "document",
+    "id": "policy-418-recommendations",
+    "url": "Research/records/policy-418-recommendations.html",
+    "activityDate": "2026-12",
+    "websiteDate": "2026-12-20",
+    "status": "Independent research",
+    "topic": "Flock & public oversight",
+    "summary": "A short companion to the November full review of the September 28, 2026 Policy 418 source edition."
+  },
+  {
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     December 2026",
+    "title": "Records Access & FOIA",
+    "type": "document",
+    "id": "records-access",
+    "url": "Research/records/records-access.html",
+    "activityDate": "2026-12",
+    "websiteDate": "2026-12-20",
+    "status": "Independent research · Background memo",
+    "topic": "Flock & public oversight",
+    "summary": "Background memo on retention, access and redactions."
+  },
+  {
+    "terms": "     The unsubmitted memorandum addresses Policy 418.5. Its precise preparation day is unknown.  Document edition   ",
+    "title": "Case numbers and search authorization",
+    "type": "recommendation",
+    "id": "search-numbers",
+    "url": "recommendations.html#item-search-numbers",
+    "activityDate": "2026-12",
+    "websiteDate": null,
+    "status": "Acknowledged",
+    "topic": "Flock & public oversight",
+    "summary": "Connect searches to a documented investigative purpose. A complaint number can aid review, but does not itself explain the reason for a search."
+  },
+  {
+    "terms": "     The question sheet and separate withheld memo address records access. The memo refers to Policy 418.4 and 418.5.  Document edition   ",
+    "title": "FOIA and records preservation",
+    "type": "recommendation",
+    "id": "record-preservation",
+    "url": "recommendations.html#item-record-preservation",
+    "activityDate": "2026-12",
+    "websiteDate": null,
+    "status": "Proposed",
+    "topic": "Flock & public oversight",
+    "summary": "Identify the custodian of existing logs and the process for preserving responsive records. Distinguish access to a record from permission to disclose its contents."
+  },
+  {
+    "terms": "     Independent alternatives paper. The city’s video program is a separate example for comparison.  Document edition   ",
+    "title": "Alternatives to Flock",
+    "type": "recommendation",
+    "id": "other-methods",
+    "url": "recommendations.html#item-other-methods",
+    "activityDate": "2026-12",
+    "websiteDate": null,
+    "status": "Proposed",
+    "topic": "Flock & public oversight",
+    "summary": "Compare less intrusive investigative tools against the operational benefit of quickly identifying a vehicle. Examine cost, false matches, coverage and retention."
+  },
+  {
+    "terms": "     County plate readers and city video surveillance are governed by different policies.  Dated messages   ",
+    "title": "Preparing questions for the Sheriff’s Office",
+    "type": "event",
+    "id": "sheriff-meeting-preparation",
+    "url": "timeline.html#item-sheriff-meeting-preparation",
+    "activityDate": "2026-11-24",
+    "websiteDate": null,
+    "status": "Correspondence",
+    "topic": "Flock & public oversight",
+    "summary": "A November 23 invitation arranged a December 7 discussion with the Sheriff. The next day’s reply identified two questions for further research. How does Policy 418 work in practice? Who can see footage from the separate Hull Park camera system?"
+  },
+  {
+    "terms": "   Adam Fierens UpNorthLive   Independent reporting   ",
     "title": "Traverse City installs three permanent Flock cameras at three public event areas",
     "type": "news",
-    "url": "Research/records/hull-park.html#press-coverage"
+    "id": "news-hull",
+    "url": "Research/records/hull-park.html#press-coverage",
+    "activityDate": "2026-11-18",
+    "websiteDate": null,
+    "status": "Reporting",
+    "topic": "Flock & public oversight",
+    "summary": "Coverage of camera installations in Traverse City provides context for the separate Hull Park analysis."
   },
   {
-    "id": "declaration-text",
-    "title": "The Declaration of Independence",
-    "type": "education",
-    "url": "Vault/index.html#declaration"
+    "terms": "     The meeting is documented by a participant’s account. A conversation with one commissioner does not establish Board action.  Firsthand account   ",
+    "title": "Discussion with Vice Chair Andrews",
+    "type": "event",
+    "id": "andrews-discussion",
+    "url": "timeline.html#item-andrews-discussion",
+    "activityDate": "2026-11-16",
+    "websiteDate": null,
+    "status": "Meeting",
+    "topic": "Flock & public oversight",
+    "summary": "The November 16 conversation with Vice Chair Andrews followed the exchange about Policy 418. Both the revised budget brief and the independent policy review were already available on the website."
   },
   {
-    "id": "constitution-text",
-    "title": "The Constitution of the United States",
-    "type": "education",
-    "url": "Vault/index.html#constitution"
+    "terms": "     These questions preceded the independent review’s release. The specific proposal for quarterly physical audits is documented separately on December 7.  Dated messages   ",
+    "title": "Questions about access, retention and audit samples",
+    "type": "event",
+    "id": "policy-questions",
+    "url": "timeline.html#item-policy-questions",
+    "activityDate": "2026-11-08",
+    "websiteDate": null,
+    "status": "Correspondence",
+    "topic": "Flock & public oversight",
+    "summary": "The reply raised questions about which investigations qualify, how outside access is reviewed, how audit samples are chosen and what happens to saved or transferred data after the retention period."
   },
   {
-    "id": "bill-rights-text",
-    "title": "The Bill of Rights",
-    "type": "education",
-    "url": "Vault/index.html#bill-of-rights"
+    "terms": "     The source policy and the independent review have different authors and serve different purposes.  Dated messages   ",
+    "title": "Policy 418 shared for review",
+    "type": "event",
+    "id": "policy-shared",
+    "url": "timeline.html#item-policy-shared",
+    "activityDate": "2026-11-07",
+    "websiteDate": null,
+    "status": "Correspondence",
+    "topic": "Flock & public oversight",
+    "summary": "A county commissioner shared the Sheriff’s written camera policy and invited specific recommendations. That made it possible to compare the proposed safeguards with the agency’s own rules."
   },
   {
-    "id": "news-record-eagle",
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County Document edition    November 2026",
+    "title": "Policy 418: Independent Review & Recommended Amendments",
+    "type": "document",
+    "id": "grand-traverse-county-grand-traverse-county-sheriff-s-office-policy-418-review-recommended-amendments-pdf",
+    "url": "Grand-Traverse-County/policy-418/review.html",
+    "activityDate": "2026-11",
+    "websiteDate": "2026-11-14",
+    "status": "Independent research",
+    "topic": "Flock & public oversight",
+    "summary": "A separate independent review examined the Sheriff’s written rules. The full review stayed outside the December submission."
+  },
+  {
+    "terms": "Augustus Chell  Traverse City Police Department    Traverse City Document edition    November 2026",
+    "title": "Hull Park Camera Deployment",
+    "type": "document",
+    "id": "hull-park",
+    "url": "Research/records/hull-park.html",
+    "activityDate": "2026-11",
+    "websiteDate": "2026-12-20",
+    "status": "Independent research",
+    "topic": "Flock & public oversight",
+    "summary": "The Hull Park analysis concerns Traverse City video surveillance under Policy 339. The county’s plate-reader policy is a separate source."
+  },
+  {
+    "terms": "     Independent November review of sections 418.1–418.6. The shorter December recommendations were also outside the packet.  Document edition   ",
+    "title": "Policy 418 amendments",
+    "type": "recommendation",
+    "id": "amendments",
+    "url": "recommendations.html#item-amendments",
+    "activityDate": "2026-11",
+    "websiteDate": null,
+    "status": "Proposed",
+    "topic": "Flock & public oversight",
+    "summary": "Compare each proposed change with the dated policy and ask the agency to identify any new language and its effective date."
+  },
+  {
+    "terms": "     Independent Hull Park analysis of TCPD Policy 339.3.1 and 339.6, distinct from county plate readers.  Document edition   ",
+    "title": "Hull Park and public video",
+    "type": "recommendation",
+    "id": "park-review",
+    "url": "recommendations.html#item-park-review",
+    "activityDate": "2026-11",
+    "websiteDate": null,
+    "status": "Proposed",
+    "topic": "Flock & public oversight",
+    "summary": "Examine how public cameras are positioned and how their use is documented and reviewed."
+  },
+  {
+    "terms": "Augustus Chell  East Bay Charter Township Board of Trustees    East Bay Charter Township     October 12, 2026",
+    "title": "East Bay Charter Township: Cover Letter & Legislative Proposal",
+    "type": "document",
+    "id": "grand-traverse-county-east-bay-township-east-bay-township-anti-flock-brief-augustus-chell-pdf",
+    "url": "Grand-Traverse-County/East-Bay-Township/2026-10-12/index.html",
+    "activityDate": "2026-10-12",
+    "websiteDate": null,
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Historical meeting document presented by Augustus Chell; preserved alongside the related brief, remarks and chronology."
+  },
+  {
+    "terms": "Augustus Chell  East Bay Charter Township Board of Trustees    East Bay Charter Township     October 12, 2026",
+    "title": "East Bay Charter Township: Prepared Text of Delivered Public Remarks",
+    "type": "document",
+    "id": "grand-traverse-county-east-bay-township-east-bay-charter-township-speech-augustus-chell-pdf",
+    "url": "Grand-Traverse-County/East-Bay-Township/2026-10-12/index.html",
+    "activityDate": "2026-10-12",
+    "websiteDate": null,
+    "status": "Delivered Public Remarks",
+    "topic": "Flock & public oversight",
+    "summary": "Prepared written text of remarks Augustus Chell delivered at this meeting; not a verified verbatim transcript. A separate written filing is not established."
+  },
+  {
+    "terms": "  East Bay Charter Township Board of Trustees   See the meeting record for the recording, documents and limits of the available evidence. East Bay Charter Township Meeting record East Bay Charter Township • A local policy proposal  ",
+    "title": "October 12, 2026 · East Bay Charter Township",
+    "type": "meeting",
+    "id": "meeting-grand-traverse-county-2026-10-12",
+    "url": "Grand-Traverse-County/East-Bay-Township/2026-10-12/index.html",
+    "activityDate": "2026-10-12",
+    "websiteDate": null,
+    "status": "Public meeting",
+    "topic": "Flock & public oversight",
+    "summary": "A cover letter and legislative proposal accompanied public remarks to the trustees. The submission and delivery are recorded separately."
+  },
+  {
+    "terms": "   Aly Kleidon Traverse City Record-Eagle   Independent reporting   ",
     "title": "Flock Cameras Land on GT Board's Radar",
     "type": "news",
-    "url": "Grand-Traverse-County/index.html#press"
+    "id": "news-record-eagle",
+    "url": "Grand-Traverse-County/index.html#press",
+    "activityDate": "2026-10-09",
+    "websiteDate": null,
+    "status": "Reporting",
+    "topic": "Flock & public oversight",
+    "summary": "Coverage followed the October 7 discussion of county support for township cameras."
+  },
+  {
+    "terms": "     The request established interest in reviewing the details. It did not establish agreement with the recommendations.  Dated messages   ",
+    "title": "A request for the full brief",
+    "type": "event",
+    "id": "brief-request",
+    "url": "timeline.html#item-brief-request",
+    "activityDate": "2026-10-08",
+    "websiteDate": null,
+    "status": "Correspondence",
+    "topic": "Flock & public oversight",
+    "summary": "A commissioner who had the four-page handout requested the longer brief. The reply included the 12-page document, and the exchange opened a discussion about meeting before the Sheriff’s update."
+  },
+  {
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     October 7, 2026",
+    "title": "Grand Traverse County: Commissioner Handout",
+    "type": "document",
+    "id": "grand-traverse-county-handout-grand-traverse-county-anti-flock-augustus-chell-10-7-26-pdf",
+    "url": "Grand-Traverse-County/2026-10-07/index.html",
+    "activityDate": "2026-10-07",
+    "websiteDate": "2026-10-11",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Historical meeting document presented by Augustus Chell; preserved alongside the related brief, remarks and chronology."
+  },
+  {
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     October 7, 2026",
+    "title": "Grand Traverse County: Legislative & Budgetary Brief",
+    "type": "document",
+    "id": "grand-traverse-county-grand-traverse-county-anti-flock-brief-augustus-chell-10-7-26-pdf",
+    "url": "Grand-Traverse-County/2026-10-07/index.html",
+    "activityDate": "2026-10-07",
+    "websiteDate": "2026-10-11",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Historical meeting document presented by Augustus Chell; preserved alongside the related brief, remarks and chronology."
+  },
+  {
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     October 7, 2026",
+    "title": "Grand Traverse County: Prepared Text of Delivered Public Remarks",
+    "type": "document",
+    "id": "grand-traverse-county-grand-traverse-county-speech-anti-flock-augustus-chell-10-7-26-pdf",
+    "url": "Grand-Traverse-County/2026-10-07/index.html",
+    "activityDate": "2026-10-07",
+    "websiteDate": "2026-10-11",
+    "status": "Delivered Public Remarks",
+    "topic": "Flock & public oversight",
+    "summary": "Prepared written text of remarks Augustus Chell delivered at this meeting; not a verified verbatim transcript. A separate written filing is not established."
+  },
+  {
+    "terms": "  Grand Traverse County Board of Commissioners   See the meeting record for the recording, documents and limits of the available evidence. Grand Traverse County Meeting record Grand Traverse County • A request for review  ",
+    "title": "October 7, 2026 · Grand Traverse County",
+    "type": "meeting",
+    "id": "meeting-grand-traverse-county-2026-10-07",
+    "url": "Grand-Traverse-County/2026-10-07/index.html",
+    "activityDate": "2026-10-07",
+    "websiteDate": null,
+    "status": "Public meeting",
+    "topic": "Flock & public oversight",
+    "summary": "A brief, handout and public comment asked for legal review of county support. The historical record describes a board request for a report from the Sheriff. The request and the proposed restrictions were different actions."
+  },
+  {
+    "terms": "     The meeting record distinguishes the written submissions from the remarks delivered on October 7.  Dated messages   ",
+    "title": "Preparing for the October 7 meeting",
+    "type": "event",
+    "id": "october-materials",
+    "url": "timeline.html#item-october-materials",
+    "activityDate": "2026-10-05",
+    "websiteDate": null,
+    "status": "Correspondence",
+    "topic": "Flock & public oversight",
+    "summary": "The Grand Traverse County brief and commissioner handout circulated for review before the meeting. The handout summarized the longer proposal on county resources."
+  },
+  {
+    "terms": "Augustus Chell  Antrim County Board of Commissioners    Antrim County     October 1, 2026",
+    "title": "Antrim County: Commissioner Handout",
+    "type": "document",
+    "id": "antrim-county-handout-antrim-county-anti-flock-augustus-chell-10-1-26-pdf",
+    "url": "Antrim-County/2026-10-01/index.html",
+    "activityDate": "2026-10-01",
+    "websiteDate": "2026-10-11",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Historical meeting document presented by Augustus Chell; preserved alongside the related brief, remarks and chronology."
+  },
+  {
+    "terms": "Augustus Chell  Antrim County Board of Commissioners    Antrim County     October 1, 2026",
+    "title": "Antrim County: Legislative & Budgetary Brief",
+    "type": "document",
+    "id": "antrim-county-antrim-county-anti-flock-brief-augustus-chell-10-1-26-pdf",
+    "url": "Antrim-County/2026-10-01/index.html",
+    "activityDate": "2026-10-01",
+    "websiteDate": "2026-10-11",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Historical meeting document presented by Augustus Chell; preserved alongside the related brief, remarks and chronology."
+  },
+  {
+    "terms": "Augustus Chell  Antrim County Board of Commissioners    Antrim County     October 1, 2026",
+    "title": "Antrim County: Prepared Text of Delivered Public Remarks",
+    "type": "document",
+    "id": "antrim-county-antrim-county-speech-anti-flock-pdf",
+    "url": "Antrim-County/2026-10-01/index.html",
+    "activityDate": "2026-10-01",
+    "websiteDate": "2026-10-11",
+    "status": "Delivered Public Remarks",
+    "topic": "Flock & public oversight",
+    "summary": "Prepared written text of remarks Augustus Chell delivered at this meeting; not a verified verbatim transcript. A separate written filing is not established."
+  },
+  {
+    "terms": "  Antrim County Board of Commissioners   See the meeting record for the recording, documents and limits of the available evidence. Antrim County Meeting record Antrim County • Competing uses of public money  ",
+    "title": "October 1, 2026 · Antrim County",
+    "type": "meeting",
+    "id": "meeting-antrim-county-2026-10-01",
+    "url": "Antrim-County/2026-10-01/index.html",
+    "activityDate": "2026-10-01",
+    "websiteDate": null,
+    "status": "Public meeting",
+    "topic": "Flock & public oversight",
+    "summary": "A seven-page brief, a three-page handout and delivered remarks asked commissioners to weigh camera support against other local priorities. Residents also spoke about the risks of misuse."
+  },
+  {
+    "terms": "   Kaitlyn Devitt UpNorthLive   Independent reporting   ",
+    "title": "Crowd packs Antrim County commissioners meeting as Flock camera debate intensifies",
+    "type": "news",
+    "id": "news-antrim",
+    "url": "Antrim-County/index.html#upnorthlive",
+    "activityDate": "2026-10-01",
+    "websiteDate": null,
+    "status": "Reporting",
+    "topic": "Flock & public oversight",
+    "summary": "The report describes the public debate at the Antrim County meeting."
+  },
+  {
+    "terms": "     Circulating drafts for feedback was separate from presenting the materials to the Board.  Dated messages   ",
+    "title": "Antrim County materials revised for public discussion",
+    "type": "event",
+    "id": "antrim-revision",
+    "url": "timeline.html#item-antrim-revision",
+    "activityDate": "2026-09-28",
+    "websiteDate": null,
+    "status": "Correspondence",
+    "topic": "Flock & public oversight",
+    "summary": "A longer brief circulated for review on September 21. By September 28, the proposal had been condensed into a seven-page brief with a separate handout for the October 1 meeting."
+  },
+  {
+    "terms": "     This was a proposed safeguard. A reader can check the agency’s written rules for what an officer must verify.  Dated messages   ",
+    "title": "Checking a camera match",
+    "type": "event",
+    "id": "corroborating-leads",
+    "url": "timeline.html#item-corroborating-leads",
+    "activityDate": "2026-09-18",
+    "websiteDate": null,
+    "status": "Correspondence",
+    "topic": "Flock & public oversight",
+    "summary": "A follow-up proposed that investigators corroborate a camera match before acting on it and connect a search to a specific case."
+  },
+  {
+    "terms": "Augustus Chell  Antrim County Board of Commissioners    Antrim County     September 17, 2026",
+    "title": "Antrim County: Initial Written Brief",
+    "type": "document",
+    "id": "antrim-county-antrim-county-anti-flock-brief-augustus-chell-9-17-26-pdf",
+    "url": "Antrim-County/2026-09-17/index.html",
+    "activityDate": "2026-09-17",
+    "websiteDate": "2026-10-11",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Historical meeting document presented by Augustus Chell; preserved alongside the related brief, remarks and chronology."
+  },
+  {
+    "terms": "  Antrim County Board of Commissioners   See the meeting record for the recording, documents and limits of the available evidence. Antrim County Meeting record Antrim County • Local control  ",
+    "title": "September 17, 2026 · Antrim County",
+    "type": "meeting",
+    "id": "meeting-antrim-county-2026-09-17",
+    "url": "Antrim-County/2026-09-17/index.html",
+    "activityDate": "2026-09-17",
+    "websiteDate": null,
+    "status": "Public meeting",
+    "topic": "Flock & public oversight",
+    "summary": "A separate brief and public comment brought the use of county resources for plate searches before the Antrim County Board of Commissioners."
+  },
+  {
+    "terms": "     An individual reply does not establish a position of the Board.  Dated messages   ",
+    "title": "What changes when sightings are linked?",
+    "type": "event",
+    "id": "county-privacy-exchange",
+    "url": "timeline.html#item-county-privacy-exchange",
+    "activityDate": "2026-09-17",
+    "websiteDate": null,
+    "status": "Correspondence",
+    "topic": "Flock & public oversight",
+    "summary": "After the September 16 public comment, the written brief was shared with a county commissioner. The reply recognized the investigative value of cameras and raised concerns about linking vehicle sightings across time and place."
+  },
+  {
+    "terms": "Augustus Chell  Grand Traverse County Board of Commissioners    Grand Traverse County     September 16, 2026",
+    "title": "Grand Traverse County: Initial Written Brief",
+    "type": "document",
+    "id": "grand-traverse-county-augustus-chell-anti-flock-brief-augustus-chell-9-16-26-pdf",
+    "url": "Grand-Traverse-County/2026-09-16/index.html",
+    "activityDate": "2026-09-16",
+    "websiteDate": "2026-10-11",
+    "status": "Submitted",
+    "topic": "Flock & public oversight",
+    "summary": "Historical meeting document presented by Augustus Chell; preserved alongside the related brief, remarks and chronology."
+  },
+  {
+    "terms": "  Grand Traverse County Board of Commissioners   See the meeting record for the recording, documents and limits of the available evidence. Grand Traverse County Meeting record Grand Traverse County • Who pays for a search?  ",
+    "title": "September 16, 2026 · Grand Traverse County",
+    "type": "meeting",
+    "id": "meeting-grand-traverse-county-2026-09-16",
+    "url": "Grand-Traverse-County/2026-09-16/index.html",
+    "activityDate": "2026-09-16",
+    "websiteDate": null,
+    "status": "Public meeting",
+    "topic": "Flock & public oversight",
+    "summary": "A written brief and public comment raised a question about township cameras. Which county staff, equipment and dispatch resources make the searches possible?"
+  },
+  {
+    "terms": "     The September brief raised the county-resource question. The October and November editions developed it further.  Document edition   ",
+    "title": "County operational support",
+    "type": "recommendation",
+    "id": "county-support",
+    "url": "recommendations.html#item-county-support",
+    "activityDate": "2026-09-16",
+    "websiteDate": null,
+    "status": "Under consideration",
+    "topic": "Flock & public oversight",
+    "summary": "Identify county resources used to support township systems. Trace dispatch time, terminal access, property and costs to the relevant authorizations."
+  },
+  {
+    "terms": "Augustus Chell      Education    ",
+    "title": "The Declaration of Independence: Text, Signers & Historical Quotations",
+    "type": "document",
+    "id": "vault-declaration-of-independence-amc-pdf",
+    "url": "Vault/index.html#declaration-pdf",
+    "activityDate": "",
+    "websiteDate": "2026-10-11",
+    "status": "Educational compilation",
+    "topic": "",
+    "summary": "Preserved historical edition."
+  },
+  {
+    "terms": " Grand Traverse County Sheriff’s Office         ",
+    "title": "Sheriff’s Office Policy 418",
+    "type": "source",
+    "id": "policy-418",
+    "url": "Grand-Traverse-County/policy-418/source.html",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Government source",
+    "topic": "Flock & public oversight",
+    "summary": ""
+  },
+  {
+    "terms": " Traverse City Police Department         ",
+    "title": "TCPD Policy 339",
+    "type": "source",
+    "id": "policy-339",
+    "url": "Traverse-City/policy-339.html",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Government source",
+    "topic": "Flock & public oversight",
+    "summary": ""
+  },
+  {
+    "terms": "John Adams     Letter to Abigail Adams · April 26, 1777     ",
+    "title": "John Adams · Letter to Abigail Adams · April 26, 1777",
+    "type": "quotation",
+    "id": "quote-john-adams",
+    "url": "Vault/quotation-review.html#quote-john-adams",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Historical quotation",
+    "topic": "",
+    "summary": "Posterity! you will never know how much it cost the present generation to preserve your freedom! I hope you will make a good use of it."
+  },
+  {
+    "terms": "Richard Henry Lee     Lee Resolution · Introduced June 7, 1776; independence clause adopted July 2     ",
+    "title": "Richard Henry Lee · Lee Resolution · Introduced June 7, 1776; independence clause adopted July 2",
+    "type": "quotation",
+    "id": "quote-richard-henry-lee",
+    "url": "Vault/quotation-review.html#quote-richard-henry-lee",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Historical quotation",
+    "topic": "",
+    "summary": "that these United Colonies are, and of right ought to be, free and independent States"
+  },
+  {
+    "terms": "Thomas Jefferson     A Summary View of the Rights of British America · July 1774     ",
+    "title": "Thomas Jefferson · A Summary View of the Rights of British America · July 1774",
+    "type": "quotation",
+    "id": "quote-thomas-jefferson",
+    "url": "Vault/quotation-review.html#quote-thomas-jefferson",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Historical quotation",
+    "topic": "",
+    "summary": "the god who gave us life, gave us liberty at the same time"
+  },
+  {
+    "terms": "Samuel Adams     Candidus · Boston Gazette · October 14, 1771     ",
+    "title": "Samuel Adams · Candidus · Boston Gazette · October 14, 1771",
+    "type": "quotation",
+    "id": "quote-samuel-adams",
+    "url": "Vault/quotation-review.html#quote-samuel-adams",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Historical quotation",
+    "topic": "",
+    "summary": "The liberties of our Country, the freedom of our civil constitution are worth defending at all hazards: And it is our duty to defend them against all attacks."
+  },
+  {
+    "terms": "John Witherspoon     The Dominion of Providence Over the Passions of Men · May 17, 1776     ",
+    "title": "John Witherspoon · The Dominion of Providence Over the Passions of Men · May 17, 1776",
+    "type": "quotation",
+    "id": "quote-john-witherspoon",
+    "url": "Vault/quotation-review.html#quote-john-witherspoon",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Historical quotation",
+    "topic": "",
+    "summary": "There is not a single instance in history in which civil liberty was lost, and religious liberty preserved entire."
+  },
+  {
+    "terms": "Benjamin Rush     Address to the People of the United States · January 1787     ",
+    "title": "Benjamin Rush · Address to the People of the United States · January 1787",
+    "type": "quotation",
+    "id": "quote-benjamin-rush",
+    "url": "Vault/quotation-review.html#quote-benjamin-rush",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Historical quotation",
+    "topic": "",
+    "summary": "The American war is over: but this is far from being the case with the American revolution."
+  },
+  {
+    "terms": "Pennsylvania Assembly     Reply to the Governor · November 11, 1755 · Preserved in the Franklin Papers     ",
+    "title": "Pennsylvania Assembly · Reply to the Governor · November 11, 1755 · Preserved in the Franklin Papers",
+    "type": "quotation",
+    "id": "quote-benjamin-franklin",
+    "url": "Vault/quotation-review.html#quote-benjamin-franklin",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Historical quotation",
+    "topic": "",
+    "summary": "Those who would give up essential Liberty, to purchase a little temporary Safety, deserve neither Liberty nor Safety."
+  },
+  {
+    "terms": "James Wilson     Pennsylvania ratifying convention · November 24, 1787     ",
+    "title": "James Wilson · Pennsylvania ratifying convention · November 24, 1787",
+    "type": "quotation",
+    "id": "quote-james-wilson",
+    "url": "Vault/quotation-review.html#quote-james-wilson",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Historical quotation",
+    "topic": "",
+    "summary": "The consequence is, that the people may change the constitutions whenever and however they please. This is a right, of which no positive institution can ever deprive them."
+  },
+  {
+    "terms": "          ",
+    "title": "American Liberty",
+    "type": "series",
+    "id": "american-liberty",
+    "url": "Vault/american-liberty.html",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Educational series",
+    "topic": "",
+    "summary": "American history and constitutional government."
+  },
+  {
+    "terms": "          ",
+    "title": "American Liberty · Episode One",
+    "type": "episode",
+    "id": "american-liberty-episode-one",
+    "url": "Vault/american-liberty-episode-one.html",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Episode companion",
+    "topic": "",
+    "summary": "Companion material preserved while the episode is in development."
+  },
+  {
+    "terms": "          ",
+    "title": "The Declaration of Independence",
+    "type": "education",
+    "id": "declaration-text",
+    "url": "Vault/index.html#declaration",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Founding document",
+    "topic": "",
+    "summary": "Founding text and supporting historical reading."
+  },
+  {
+    "terms": "          ",
+    "title": "The Constitution of the United States",
+    "type": "education",
+    "id": "constitution-text",
+    "url": "Vault/index.html#constitution",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Founding document",
+    "topic": "",
+    "summary": "Founding text and supporting historical reading."
+  },
+  {
+    "terms": "          ",
+    "title": "The Bill of Rights",
+    "type": "education",
+    "id": "bill-rights-text",
+    "url": "Vault/index.html#bill-of-rights",
+    "activityDate": "",
+    "websiteDate": null,
+    "status": "Founding document",
+    "topic": "",
+    "summary": "Founding text and supporting historical reading."
+  },
+  {
+    "terms": "     See the dated release list and the original editions.  Publication record   ",
+    "title": "Twelve documents added to the library",
+    "type": "event",
+    "id": "december-release",
+    "url": "timeline.html#item-december-release",
+    "activityDate": "2026-12-20",
+    "websiteDate": null,
+    "status": "Website publication",
+    "topic": "Flock & public oversight",
+    "summary": "Five submitted memoranda and seven independent analyses became available here. Their website release dates do not establish when the issues were first raised."
   }
 ]
